@@ -20,7 +20,7 @@ Không. Dựa trên trải nghiệm của bản thân, em không giới thiệu 
 
 **Bạn có đề xuất gì để cải thiện trải nghiệm thực tập?**
 
-Nên phổ biến rõ các quy định, trách nhiệm và tiêu chí đánh giá ngay từ đầu. Hãy giao cho thực tập sinh những nhiệm vụ thực tế với mục tiêu và kết quả cần bàn giao cụ thể, đồng thời cung cấp hướng dẫn và tài liệu cần thiết để hoàn thành công việc. Cách làm này giúp nhiệm vụ có mục đích rõ ràng hơn và giúp thực tập sinh hiểu được mối liên hệ giữa công việc với chương trình.
+Nên phổ biến rõ các quy định, trách nhiệm và tiêu chí đánh giá ngay từ đầu. Hãy giao cho thực tập sinh những nhiệm vụ thực tế với mục tiêu và kết quả cần bàn giao cụ thể, đồng thời cung cấp hướng dẫn và tài liệu cần thiết để hoàn thành công việc. 
 
 **Bạn có muốn tiếp tục tham gia chương trình trong tương lai không?**
 
