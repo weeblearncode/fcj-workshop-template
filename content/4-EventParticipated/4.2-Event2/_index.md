@@ -6,96 +6,54 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Summary Report: Exploring Technology and Real-World Applications at AWS with Greenwich Vietnam Students
+# Event Report: Exploring Technology at AWS with Greenwich Vietnam Students
 
-### Event Objectives
+**Date:** October 26, 2026
 
-- Provide Greenwich Vietnam students with opportunities to experience the professional working environment at Amazon Web Services (AWS).
-- Explore how technologies such as Artificial Intelligence (AI), Cloud Computing, and Cybersecurity are applied in businesses.
-- Help students better understand the knowledge, skills, and mindset required to develop a career in the IT industry.
-- Connect academic knowledge with practical experience through a Workshop and Company Visit.
-- Introduce OJT internship opportunities that allow students to gain professional experience and work with real-world projects.
+**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
+
+**Role:** Greenwich Vietnam student and AWS OJT intern
+
+### Objectives
+
+The program gave students a closer look at the AWS workplace and showed how AI, Cloud Computing, and Cybersecurity are used in businesses. Through workshops and a company visit, it also connected academic concepts with internship opportunities and real projects.
 
 ### Speakers
 
-- **Nguyễn Gia Hưng** – Head of Solutions Architect, Vietnam & Cambodia, Amazon Web Services (AWS).
-- **Lu Hoan Thien**. - AWS MENTOR MEMBER
+- **Nguyễn Gia Hưng** – Head of Solutions Architect, Vietnam & Cambodia, Amazon Web Services
+- **Lu Hoan Thien** – AWS Mentor
 
 ### Key Highlights
 
-#### Workplace Experience at Amazon Web Services
+**Experience at Amazon Web Services**
 
-- Participated in a Workshop and Company Visit at Amazon Web Services.
-- Had the opportunity to experience a corporate environment and learn about the operations of a leading technology company.
-- Explored the role of Cloud and AI technologies in solving real-world business challenges.
+The workshop and company visit offered a view of how a leading technology company operates and how Cloud and AI technologies address real business problems.
 
-#### Insights into Technology and the IT Industry
+**Technology and the IT Industry**
 
-- Listened to insights from Nguyễn Gia Hưng about the technology industry and its development trends.
-- Learned how technology solutions are implemented and applied in business environments.
-- Gained a better understanding of the technical knowledge, skills, and mindset required to develop a career in IT.
-- Explored practical applications of AI, Cloud Computing, and Cybersecurity.
+Nguyễn Gia Hưng discussed technology trends, the implementation of enterprise solutions, and the mindset required to grow in IT. The talk also covered practical uses of AI, Cloud Computing, and Cybersecurity.
 
-#### Connecting Academic Learning with OJT Experience
+**Connecting Learning with OJT**
 
-- Learned about On-the-Job Training (OJT) internship opportunities at AWS.
-- Gained insights into professional working environments and corporate workflows.
-- Had opportunities to participate in real-world projects and apply academic knowledge to practical tasks.
-- Understood the value of practical experience in developing professional capabilities.
+The program explained professional workflows, internship project opportunities, and how academic knowledge can be applied to daily tasks. It demonstrated how enterprise experience helps bridge theory and practice.
 
-### Key Takeaways
+### Knowledge Gained
 
-#### Technology Knowledge
+- A clearer understanding of Cloud technology in business operations.
+- The potential of AI in practical technology solutions.
+- The role of security in deploying and operating systems.
+- The technical skills, analytical thinking, and problem-solving abilities expected in IT.
 
-- **Cloud Computing:** Better understood the role of Cloud technology in business operations and problem-solving.
-- **Artificial Intelligence:** Recognized the potential of AI in practical technology solutions.
-- **Cybersecurity:** Understood the importance of security when deploying and operating technology systems.
+### Application
 
-#### Career Orientation in the IT Industry
+I can connect AI, Cloud, and Cybersecurity knowledge with my AWS internship tasks and continue improving my technical and analytical skills. The experience also helped me identify areas for further professional development.
 
-- Gained a clearer understanding of the knowledge and skills required in professional environments.
-- Recognized the importance of practical thinking and problem-solving abilities.
-- Developed a broader perspective on career opportunities and professional development in IT.
+### Lessons Learned
 
-#### Connecting Academic Knowledge with Practical Experience
+Technical knowledge becomes valuable when applied through practice. Analytical thinking, problem-solving, adaptability, and continuous learning are essential. OJT provides a pathway for turning academic knowledge into professional experience.
 
-- Recognized the difference between learning theoretical concepts and applying them in real working environments.
-- Understood the value of participating in projects and experiencing corporate workflows.
-- Recognized the importance of continuous learning and keeping up with new technologies.
+### Event Photo
 
-### Applying to Work
+![AWS Company Visit](/fcj-workshop-template/images/event2.jpg)
 
-- **Applying Technical Knowledge:** Connect knowledge of AI, Cloud, and Cybersecurity with tasks during my AWS internship.
-- **Developing Skills:** Proactively improve technical skills, analytical thinking, and problem-solving abilities.
-- **Gaining Practical Experience:** Apply academic knowledge to tasks and projects in a professional environment.
-- **Career Development:** Identify the knowledge and skills that I need to continue developing in the IT industry.
-- **Continuous Learning:** Follow technology trends and actively explore new solutions.
-
-### Event Experience
-
-Participating in this program as both a Greenwich Vietnam student and an AWS intern allowed me to view corporate engagement from both academic and professional perspectives.
-
-#### Perspective as a Greenwich Vietnam Student
-
-- Had the opportunity to experience the working environment of a major technology company.
-- Expanded my understanding of how AI, Cloud, and Cybersecurity are applied in businesses.
-- Better understood the connection between academic knowledge and the practical requirements of the IT industry.
-
-#### Perspective as an AWS Intern
-
-- Gained additional insights into the professional working environment of Cloud Computing.
-- Recognized the importance of applying technical knowledge to real-world tasks.
-- Became more motivated to learn proactively, improve my skills, and develop my technical capabilities during the internship.
-
-#### Lessons Learned
-
-- Technical knowledge needs to be combined with practical experience to develop professional capabilities.
-- Understanding how technologies are applied in businesses helps make learning more effective and career-oriented.
-- Technical skills, problem-solving abilities, and adaptability are all important in the IT industry.
-- Corporate visits and OJT programs provide opportunities to gradually turn academic knowledge into professional experience.
-
-### Some Event Photos
-![AWS Company Visit Event](/fcj-workshop-template/images/event2.jpg)
-
-
-> Overall, the Workshop and Company Visit at Amazon Web Services was a valuable opportunity to connect academic knowledge with real-world working environments. Participating as both a Greenwich Vietnam student and an AWS intern gave me broader insights into the technology industry, a better understanding of business expectations, and clearer direction for my professional development.
+> The program connected academic learning with real workplace practice, broadened my understanding of industry expectations, and clarified my career direction.

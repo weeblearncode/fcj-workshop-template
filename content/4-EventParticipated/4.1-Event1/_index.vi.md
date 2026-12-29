@@ -6,120 +6,67 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Báo cáo tổng kết: First Cloud AI Journey Meetup
+# Báo cáo sự kiện: First Cloud AI Journey Meetup
 
-### Mục tiêu sự kiện
+**Thời gian:** 24/10/2026
 
-- Chia sẻ kiến thức thực tiễn và các ứng dụng thực tế của AWS Cloud và Trí tuệ nhân tạo (AI).
-- Giới thiệu các dịch vụ AWS hiện đại phục vụ phát triển AI và bảo mật Cloud.
-- Tìm hiểu cách AI Agent hỗ trợ quá trình phát triển phần mềm và vận hành doanh nghiệp.
-- Tạo cơ hội học hỏi từ các chuyên gia trong ngành và kết nối với cộng đồng AWS.
+**Địa điểm:** Tầng 26, Tòa nhà Bitexco Financial Tower, Thành phố Hồ Chí Minh
+
+**Vai trò:** Người tham dự
+
+### Mục tiêu
+
+Sự kiện giúp người tham gia trao đổi kiến thức thực tế về AWS Cloud và Trí tuệ nhân tạo, đồng thời tìm hiểu các dịch vụ AWS hiện đại, cách triển khai AI Agent và vai trò của bảo mật trong quy trình phát triển. Chương trình cũng tạo điều kiện gặp gỡ chuyên gia và kết nối với cộng đồng AWS.
 
 ### Diễn giả
 
 - **Kiệt Trần** – Revve AI
 - **Long Huỳnh** – Styl Solution
 - **Thịnh Nguyễn** – Styl Solution
-- **Xuân An** – Leader, AWS Student Builder Group HCMUTE
+- **Xuân An** – AWS Student Builder Group HCMUTE
 - **Khoa Kiều** – Tech Lead, ACB
 - **Nghi Danh** – AWS Community Builder
 
-### Nội dung nổi bật
+### Nội dung chính
 
-#### Hear, Think, Speak – Xây dựng hệ thống Voice AI Contact Center bằng AWS
+**Hear, Think, Speak – Voice AI Contact Center trên AWS**
 
-- Tìm hiểu kiến trúc của hệ thống tổng đài Voice AI sử dụng tiếng Việt.
-- Khám phá cách Voice AI hỗ trợ tự động hóa tương tác với khách hàng và quy trình phỏng vấn.
-- Theo dõi demo thực tế về hệ thống AI thực hiện phỏng vấn qua điện thoại cho vị trí Cloud Engineer.
+Phiên chia sẻ giới thiệu kiến trúc tổng đài Voice AI dùng tiếng Việt, cách tự động hóa tương tác khách hàng và quy trình phỏng vấn. Bài trình bày có minh họa một hệ thống AI thực hiện phỏng vấn qua điện thoại cho vị trí Cloud Engineer.
 
-#### AWS Resource Access Manager
+**AWS Resource Access Manager**
 
-- Tìm hiểu cách chia sẻ tài nguyên AWS giữa nhiều tài khoản trong AWS Organization.
-- Khám phá phương pháp quản lý tài nguyên và quản trị tập trung.
-- Hiểu vai trò của IAM Policies và Service Control Policies (SCPs) trong kiểm soát quyền truy cập.
+Nội dung trình bày cách chia sẻ tài nguyên AWS giữa nhiều tài khoản trong cùng AWS Organization, quản trị tài nguyên tập trung và vai trò của IAM Policies cùng Service Control Policies trong kiểm soát truy cập.
 
-#### AWS Penetration Testing và tự động hóa bảo mật
+**Kiểm thử xâm nhập AWS và tự động hóa bảo mật**
 
-- Tìm hiểu AWS Continuum và Security Agent trong kiểm thử bảo mật Cloud.
-- Khám phá cách kiểm tra mã Terraform và phát hiện các vấn đề bảo mật tiềm ẩn.
-- Tìm hiểu cách tích hợp kiểm tra bảo mật tự động vào GitLab và GitHub Pull Requests.
-- Hiểu tầm quan trọng của kiểm thử bảo mật trước khi triển khai ứng dụng.
+Phần này cho thấy cách AWS Continuum và Security Agent hỗ trợ kiểm tra mã Terraform, phát hiện rủi ro bảo mật và đưa kiểm thử tự động vào quy trình GitLab hoặc GitHub Pull Request. Các kiến thức nhấn mạnh rằng bảo mật cần được xem xét trước khi triển khai.
 
-#### Amazon Bedrock AgentCore
+**Amazon Bedrock AgentCore**
 
-- Tìm hiểu Amazon Bedrock AgentCore và vai trò của dịch vụ trong xây dựng AI Agent phục vụ môi trường thực tế.
-- Khám phá các thành phần Agent Runtime và Agent Memory.
-- Hiểu sự khác biệt giữa quản lý bộ nhớ ngắn hạn và dài hạn của AI Agent.
+Các diễn giả giải thích vai trò của Amazon Bedrock AgentCore trong xây dựng AI Agent cho môi trường thực tế. Nội dung tập trung vào Agent Runtime, Agent Memory và cách phân biệt trí nhớ ngắn hạn với trí nhớ dài hạn.
 
-#### Kiro Crew
+**Kiro Crew**
 
-- Tìm hiểu cách AI Agent hỗ trợ kiểm tra mã nguồn và giám sát hệ thống.
-- Khám phá Artifacts và cách quản lý Context Window.
-- Tìm hiểu Auto Compact và các phương pháp tối ưu việc sử dụng Context và Token.
-- Hiểu tầm quan trọng của Memory Management và Security Guardrails trong bảo vệ hạ tầng và thông tin nhạy cảm.
+Phiên chia sẻ trình bày cách AI Agent hỗ trợ rà soát mã nguồn và giám sát hệ thống, cách quản lý Artifacts và Context Window, cùng các biện pháp tối ưu Context và Token. Bài học nhấn mạnh tầm quan trọng của Memory Management và Security Guardrails.
 
-### Những kiến thức và kinh nghiệm thu được
+### Kiến thức thu được
 
-#### AWS Cloud và kiến trúc hệ thống
+- Hiểu cách chia sẻ tài nguyên AWS và quản lý quyền truy cập trong nhiều tài khoản.
+- Nhận biết vai trò của bảo mật sớm trong quy trình phát triển.
+- Nắm vững hơn cách Voice AI có thể hỗ trợ tương tác khách hàng.
+- Tìm hiểu các thành phần cần thiết để thiết kế và vận hành AI Agent.
+- Hiểu cách kiểm soát bộ nhớ, context và các lớp bảo vệ cho AI Agent.
 
-- **Quản lý tài nguyên:** Hiểu cách chia sẻ và quản trị tài nguyên AWS giữa nhiều tài khoản.
-- **Kiểm soát truy cập:** Nhận thức vai trò của IAM Policies và SCPs trong quản lý quyền truy cập.
-- **Bảo mật Cloud:** Tìm hiểu cách áp dụng kiểm tra bảo mật tự động vào quy trình phát triển phần mềm.
+### Áp dụng
 
-#### Trí tuệ nhân tạo và AI Agent
+Em có thể sử dụng kiến thức về quản lý tài nguyên, IAM, SCP và kiểm thử bảo mật tự động trong các dự án Cloud. Những phương pháp về Voice AI và AI Agent cũng là hướng để em nghiên cứu sâu hơn, trong khi công cụ Kiro có thể hỗ trợ rà soát mã và cải thiện quy trình phát triển.
 
-- **Voice AI:** Hiểu cách ứng dụng AI giọng nói để cải thiện tương tác với khách hàng.
-- **AgentCore:** Tìm hiểu các thành phần cần thiết để xây dựng và vận hành AI Agent.
-- **Quản lý bộ nhớ:** Hiểu cách AI Agent quản lý thông tin ngắn hạn và dài hạn.
-- **Công cụ phát triển AI:** Khám phá cách Kiro Crew hỗ trợ phát triển phần mềm và vận hành hệ thống.
+### Trải nghiệm
 
-#### Bảo mật và quy trình phát triển
+Tham gia sự kiện giúp em mở rộng góc nhìn về AWS, AI và phần mềm hiện đại. Em học được cách kết nối kiến thức kỹ thuật với tình huống thực tế, trao đổi với các chuyên gia và cập nhật cách tổ chức bảo mật, quản lý tài nguyên cùng bộ nhớ của AI trong các hệ thống doanh nghiệp. Sự kiện cũng nhắc em rằng việc theo kịp công nghệ đòi hỏi thực hành liên tục.
 
-- Tích hợp các bước kiểm tra bảo mật vào quy trình phát triển phần mềm.
-- Kiểm tra cấu hình hạ tầng trước khi triển khai.
-- Áp dụng cơ chế bảo vệ để hạn chế thay đổi hạ tầng ngoài ý muốn và rò rỉ thông tin nhạy cảm.
-- Quản lý Context và Memory của AI để nâng cao hiệu quả hoạt động của AI Agent.
-
-### Khả năng áp dụng vào công việc
-
-- **Tìm hiểu dịch vụ AWS:** Vận dụng kiến thức về quản lý tài nguyên và kiểm soát quyền truy cập vào các dự án Cloud trong tương lai.
-- **Nâng cao bảo mật Cloud:** Tìm hiểu cách tích hợp kiểm tra bảo mật tự động trong quá trình phát triển và triển khai ứng dụng.
-- **Tìm hiểu phát triển AI Agent:** Tiếp tục nghiên cứu Amazon Bedrock AgentCore và các ứng dụng thực tế.
-- **Ứng dụng công cụ AI:** Khám phá cách sử dụng các công cụ như Kiro để hỗ trợ kiểm tra mã nguồn và cải thiện quy trình phát triển.
-- **Học hỏi liên tục:** Tiếp tục tìm hiểu AWS và AI thông qua các dự án thực hành và hoạt động cộng đồng.
-
-### Trải nghiệm tham gia sự kiện
-
-Tham gia **First Cloud AI Journey Meetup** là cơ hội giúp em mở rộng kiến thức về AWS Cloud, Trí tuệ nhân tạo và các phương pháp phát triển phần mềm hiện đại.
-
-#### Học hỏi từ các diễn giả có kinh nghiệm
-
-- Tiếp thu kinh nghiệm thực tế từ các chuyên gia trong lĩnh vực Cloud Computing, phát triển AI và bảo mật hệ thống.
-- Hiểu thêm cách các dịch vụ AWS và công nghệ AI được ứng dụng trong môi trường doanh nghiệp.
-- Cập nhật xu hướng công nghệ thông qua các bài trình bày kỹ thuật và demo thực tế.
-
-#### Tiếp cận kiến thức kỹ thuật và ứng dụng thực tế
-
-- Tìm hiểu các phương pháp xây dựng ứng dụng Voice AI trên AWS.
-- Tiếp cận kiến thức về chia sẻ tài nguyên và quản lý quyền truy cập Cloud.
-- Hiểu rõ hơn về kiểm thử bảo mật tự động và bảo vệ hạ tầng.
-- Khám phá kiến trúc và phương pháp quản lý bộ nhớ của AI Agent.
-
-#### Giao lưu và kết nối
-
-- Có cơ hội giao lưu với diễn giả và những người tham gia trong cộng đồng AWS.
-- Trao đổi kiến thức và tiếp nhận nhiều góc nhìn khác nhau về Cloud Computing và Trí tuệ nhân tạo.
-- Cải thiện khả năng tiếp thu nội dung kỹ thuật thông qua trao đổi với những người có kinh nghiệm.
-
-#### Bài học kinh nghiệm
-
-- Khi xây dựng giải pháp Cloud, cần chú trọng đến bảo mật, quản trị và quản lý tài nguyên ngay từ đầu.
-- AI Agent cần có môi trường vận hành, cơ chế quản lý bộ nhớ và các lớp bảo vệ phù hợp.
-- Tự động hóa có thể nâng cao hiệu quả phát triển phần mềm và vận hành bảo mật Cloud.
-- Việc cập nhật công nghệ mới đòi hỏi quá trình học hỏi liên tục và thực hành thường xuyên.
-
-### Một số hình ảnh tại sự kiện
+### Hình ảnh
 
 ![First Cloud AI Journey Meetup](/fcj-workshop-template/images/event%201.jpg)
 
-> Nhìn chung, First Cloud AI Journey Meetup đã mang đến nhiều kiến thức kỹ thuật và góc nhìn thực tế về AWS Cloud và Trí tuệ nhân tạo. Sự kiện cũng giúp em có cơ hội kết nối với cộng đồng công nghệ và hiểu rõ hơn cách các công nghệ này được ứng dụng trong các dự án thực tế.
+> Sự kiện mang lại nhiều góc nhìn thực tế về AWS Cloud, trí tuệ nhân tạo và quy trình phát triển phần mềm, đồng thời giúp em mở rộng kết nối trong cộng đồng công nghệ.

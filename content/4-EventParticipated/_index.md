@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-During my internship, I participated in four events related to AWS Cloud, Artificial Intelligence, and modern software development. These experiences helped me connect theoretical knowledge with real-world applications, learn from industry professionals, and gain a better understanding of the technology industry.
+During my internship, I attended three events covering AWS Cloud, Artificial Intelligence, and software development. These experiences helped me connect academic knowledge with real-world situations and gain a deeper understanding of the technology industry.
 
 ### [Event 1 – First Cloud AI Journey Meetup](4.1-Event1/)
 
@@ -14,60 +14,44 @@ During my internship, I participated in four events related to AWS Cloud, Artifi
 
 &emsp;**Date:** October 24, 2026
 
-&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
 
 &emsp;**Role:** Attendee
 
-&emsp;**Main Activities:** Participated in discussions and knowledge-sharing sessions about AWS Cloud and Artificial Intelligence, including practical applications of cloud technologies, Voice AI, Amazon Bedrock AgentCore, AWS Resource Access Manager, Cloud Security, and AI Agents.
+&emsp;**Main Activities:** Joined sessions on AWS Cloud and Artificial Intelligence, including Voice AI, Amazon Bedrock AgentCore, AWS Resource Access Manager, Cloud Security, and AI Agents.
 
-&emsp;**Outcomes:** Gained practical insights into AWS Cloud and AI technologies, improved my understanding of their real-world applications, and learned about emerging approaches to building AI-powered solutions.
+&emsp;**Outcomes:** Built practical knowledge of AWS and AI technologies, gained a clearer view of real-world applications, and explored approaches to intelligent application development.
 
 ---
 
-### [Event 2 – Exploring Technology and Gaining Practical Insights at AWS](4.2-Event2/)
+### [Event 2 – Exploring Technology at AWS](4.2-Event2/)
 
-&emsp;**Event Name:** Exploring Technology and Gaining Practical Insights at AWS with Greenwich Vietnam Students (Workplace Experience)
+&emsp;**Event Name:** Exploring Technology and Practical Applications at AWS with Greenwich Vietnam Students
 
 &emsp;**Date:** October 26, 2026
 
-&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
 
-&emsp;**Role:** Greenwich Vietnam student and AWS On-the-Job Training (OJT) intern
+&emsp;**Role:** Greenwich Vietnam student and AWS OJT intern
 
-&emsp;**Main Activities:** Participated in an AWS Workshop and Company Visit featuring industry insights from Nguyễn Gia Hưng, Head of Solutions Architect for Vietnam and Cambodia at AWS, and Lu Hoan Thien. The event covered practical applications of Artificial Intelligence, Cloud Computing, and Cybersecurity, as well as workplace experiences and career development opportunities.
+&emsp;**Main Activities:** Joined a workshop and company visit, learned about AI, Cloud Computing, Cybersecurity, workplace practices, and career development opportunities.
 
-&emsp;**Outcomes:** Gained a better understanding of how enterprise technologies are applied in real business environments, learned from industry professionals, and gained insights into professional skills, career development, and practical project opportunities during the OJT journey.
-
----
-
-### [Event 3 – The Software Factory](4.3-Event3/)
-
-&emsp;**Event Name:** The Software Factory
-
-&emsp;**Date & Time:** December 19, 2026 – 09:00
-
-&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
-
-&emsp;**Role:** Attendee
-
-&emsp;**Main Activities:** Participated in a technology-focused event exploring the evolution of software engineering with AI. The main topics included AI Agents, Agentic Development, Software Factory, Dark Factory, Systems Thinking, Engineering Judgement, and System Ownership. The event also included knowledge-sharing sessions, discussions, and networking activities.
-
-&emsp;**Outcomes:** Developed a broader understanding of how AI is transforming software development workflows, learned about the importance of engineering judgement and system ownership, and gained new perspectives on the future of AI-assisted software engineering.
+&emsp;**Outcomes:** Developed a better understanding of enterprise technology use, connected academic concepts with real work, and identified skills needed for an IT career.
 
 ---
 
-### [Event 4 – Cloud Mastery x FCAJ: CloudOps](4.4-event4/)
+### [Event 4 – Cloud Mastery x FCAJ: CloudOps](4.4-Event4/)
 
 &emsp;**Event Name:** Cloud Mastery x FCAJ – CloudOps
 
-&emsp;**Date & Time:** December 12, 2026 – Morning
+&emsp;**Date:** Morning, December 12, 2026
 
-&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
 
 &emsp;**Role:** Attendee
 
-&emsp;**Main Activities:** Attended technical sessions covering secure software releases, autonomous CloudOps, Chaos Engineering, AWS networking, Multi-AZ resilience, and an interactive knowledge-sharing activity.
+&emsp;**Main Activities:** Attended sessions on secure software releases, CloudOps, Chaos Engineering, AWS networking, system resilience, and interactive technical learning.
 
-&emsp;**Outcomes:** Improved my understanding of enterprise CloudOps, secure deployment, automation, system reliability, AWS networking, and future improvement opportunities for FabricAdvisor AI.
+&emsp;**Outcomes:** Improved understanding of AWS operations, secure deployment, automation, reliability, Cloud networking, and future project improvements.
 
-These four events provided valuable opportunities to strengthen my technical knowledge, improve my understanding of industry practices, and develop professional skills. The knowledge and experiences gained from these activities will support my ongoing internship work and future career development.
+These three events helped me strengthen technical knowledge, observe how technology is used in practice, and develop professional skills relevant to my internship and future career.

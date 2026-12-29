@@ -8,118 +8,67 @@ pre: " <b> 4.4. </b> "
 
 # Event Report: Cloud Mastery x FCAJ – CloudOps
 
-**Date:** December 12, 2026 (Morning)
+**Date:** Morning, December 12, 2026
 
-**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
 
 **Organizers:** FPT University and First Cloud AI Journey (FCAJ)
 
 **Role:** Attendee
 
-### Event Objectives
+### Objectives
 
-- Explore practical CloudOps practices in enterprise environments.
-- Understand secure software development and deployment strategies.
-- Learn about automation, Chaos Engineering, and autonomous cloud operations.
-- Develop knowledge of AWS networking and system resilience.
-- Connect academic knowledge with real-world engineering challenges.
+The event covered enterprise CloudOps practices, secure software development, automation, Chaos Engineering, AWS networking, and system resilience.
 
 ### Speakers
 
-- **Xuân An** – Master of Ceremonies.
-- **Duy Khánh** – NAB.
-- **Phuc Khang** – FCAJ Member.
+- **Xuân An** – Master of Ceremonies
+- **Duy Khánh** – NAB
+- **Phuc Khang** – FCAJ Member
 - **Lê Lực** – LPC Co., Ltd.
-- **Duy Khiêm** – Styl Solutions.
+- **Duy Khiêm** – Styl Solutions
 - **Đỗ Hoàng Hiếu** – LPC Co., Ltd.
 
 ### Key Highlights
 
-#### 1. From Secure Code to Safe Release
+**From Secure Code to Safe Release**
 
-Presented by Duy Khánh, this session introduced enterprise CloudOps practices and emphasized the importance of integrating security throughout the software development lifecycle.
+Duy Khánh discussed Shift-Left Security, Snyk-based vulnerability detection, Rolling, Blue/Green and Canary releases, and Feature Flags. The session stressed that security and reliability should be considered during development rather than only after deployment.
 
-- Shift-Left Security and early vulnerability detection using Snyk.
-- Rolling, Blue/Green, and Canary deployment strategies.
-- Feature Flags for controlling the release of new functionality.
-- Reducing deployment risks and minimizing service interruptions.
+**Build, Heal, Break – Toward Autonomous Cloud Operations**
 
-The presentation helped me understand that security and operational reliability should be considered from the beginning of development rather than only after deployment.
+Phuc Khang explained how automation can reduce manual work and operational bottlenecks. The content included Backstage, temporary environments for individual Pull Requests, Chaos Engineering and AWS FIS, closed-loop recovery, and the direction toward Agentic Operations.
 
-#### 2. Build, Heal, Break: The Journey Toward Autonomous Cloud Operations on AWS
+**VPC Peering and Transit Gateway**
 
-Presented by Phuc Khang, this session explored how automation can reduce manual workloads and operational bottlenecks.
+Lê Lực and Duy Khiêm explained network connectivity across complex environments, the difference between VPC Peering and AWS Transit Gateway, Inspection VPC, VPN, AWS Direct Connect, and the trade-offs among security, scalability, and cost.
 
-- **Build:** Self-service development platforms using Backstage and temporary environments for individual Pull Requests.
-- **Break:** Controlled failure experiments using Chaos Engineering and AWS Fault Injection Service (AWS FIS).
-- **Heal:** Closed-loop recovery mechanisms and the evolution toward Agentic Operations.
+**Collapse or Survive – When an Availability Zone Fails**
 
-This presentation gave me valuable insights into proactive resilience testing, automated recovery, and the future of cloud operations.
+Đỗ Hoàng Hiếu discussed Gray Failure, RTO, RPO, SLO, Static Stability, and Amazon Application Recovery Controller Zonal Shift. The presentation showed that a Multi-AZ design still requires operational preparation and recovery capacity.
 
-#### 3. VPC Peering & Transit Gateway: Connecting the Sky
+**Interactive Activity**
 
-Presented by Lê Lực and Duy Khiêm, this session explored network connectivity across complex enterprise environments, particularly in the banking sector.
+The event ended with a technical quiz developed by the FCAJ team. Nearly 200 students worked together to answer questions and defeat a virtual boss, reinforcing the technical sessions and encouraging teamwork.
 
-- Differences between VPC Peering and AWS Transit Gateway.
-- Network connectivity across multiple AWS accounts.
-- Centralized traffic inspection using an Inspection VPC.
-- Hybrid Cloud connectivity through VPN and AWS Direct Connect.
-- Balancing security, scalability, and operational costs.
+### Lessons Learned
 
-The session helped me understand how to select appropriate cloud networking solutions according to system requirements and organizational scale.
+- Security should be included from the earliest stages of development.
+- Automated deployment and recovery can reduce operational workloads.
+- Chaos Engineering reveals weaknesses through controlled experiments.
+- Cloud network decisions must balance security, scalability, and cost.
+- High availability needs more than distributing resources across Availability Zones.
 
-#### 4. Collapse or Survive: When an Availability Zone Fails
+### Application to Work
 
-Presented by Đỗ Hoàng Hiếu, this session examined why Multi-AZ architectures may still experience failures despite appearing reliable in theory.
-
-- Understanding Gray Failure and partially degraded systems.
-- Recovery Time Objective (RTO), Recovery Point Objective (RPO), and Service Level Objective (SLO).
-- Static Stability and preparing sufficient capacity in advance.
-- Using Amazon Application Recovery Controller (ARC) Zonal Shift to respond to Availability Zone disruptions.
-
-The presentation emphasized that system resilience requires careful planning, operational readiness, and a realistic understanding of failure scenarios.
-
-#### 5. Interactive Knowledge-Sharing Activity
-
-The event concluded with an interactive quiz game developed by the internal FCAJ team.
-
-Nearly 200 students collaborated by answering technical questions to defeat a virtual boss. The activity created an engaging learning environment, reinforced knowledge from the technical sessions, and encouraged teamwork.
-
-### Key Takeaways
-
-- Security should be integrated into software development from its earliest stages.
-- Automated deployment and recovery processes can reduce operational workloads.
-- Chaos Engineering helps identify system weaknesses through controlled experiments.
-- Cloud networking decisions should consider security, scalability, and cost.
-- High availability requires more than distributing resources across multiple Availability Zones.
-- Interactive activities encourage collaboration and active learning.
-
-### Applying to Work
-
-The knowledge shared during the workshop was relevant to the development and deployment of FabricAdvisor AI.
-
-- Consider integrating security checks earlier in the development process.
-- Explore controlled release procedures to improve deployment reliability.
-- Investigate automated monitoring and recovery as future improvements.
-- Apply AWS networking knowledge when considering infrastructure expansion.
-- Recognize the importance of reliability objectives and recovery strategies.
-
-These are potential improvements for future development rather than features already implemented in the current FabricAdvisor AI architecture.
+I may consider earlier security checks, controlled release methods, and automated monitoring or recovery when improving FabricAdvisor AI in the future. These ideas are not features already implemented in the project's current architecture.
 
 ### Event Experience
 
-The Cloud Mastery workshop provided a valuable opportunity to explore enterprise-level CloudOps practices and understand the challenges of operating reliable cloud systems.
+The workshop showed how technical decisions connect with real enterprise operations. The discussions on secure releases, automation, networking, and resilience expanded my understanding of Cloud engineering responsibilities. The closing activity also demonstrated that technology learning can be engaging and collaborative.
 
-I particularly appreciated how the speakers connected technical concepts with practical engineering decisions. Their discussions about secure releases, automation, networking, and system resilience broadened my understanding of cloud engineering responsibilities.
+### Event Photos
 
-The interactive activity also demonstrated how technology can make learning more engaging and collaborative.
+![Cloud Mastery x FCAJ 1](../../images/Event4.jpg)
 
-I am grateful to FPT University, the FCAJ organizers, mentors, administrators, and speakers for creating opportunities for students to learn from real-world industry experiences.
-
-This event further encouraged me to continue developing my knowledge of AWS, CloudOps, and software engineering.
-
-### Some Event Photos
-
-![Cloud Mastery x FCAJ event photo 1](../../images/Event4.jpg)
-
-![Cloud Mastery x FCAJ event photo 2](../../images/Event41.jpg)
+![Cloud Mastery x FCAJ 2](../../images/Event41.jpg)
