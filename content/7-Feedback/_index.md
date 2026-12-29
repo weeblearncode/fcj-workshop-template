@@ -14,7 +14,7 @@ Future interns would have a clearer and more productive experience if expectatio
 
 **Would you recommend this internship to a friend? Why or why not?**
 
-No. Based on my experience, I would not recommend it to someone seeking structured AWS training. I did not receive enough guided instruction on AWS, so most of what I learned came from independent study. This reflects my personal experience in the program.
+No. I would not recommend it to a friend because I did not receive AWS instruction through the internship. Everything I learned about AWS came from self-study.
 
 ### Suggestions and Expectations
 
