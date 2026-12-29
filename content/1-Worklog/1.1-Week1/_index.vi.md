@@ -1,23 +1,22 @@
 ---
 title: "Worklog Tuần 1"
-date: 2026-10-03
+date: 2026-10-17
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
 ## Mục tiêu tuần 1
-Tìm hiểu môi trường thực tập, quy trình làm việc của nhóm và bối cảnh ứng dụng ban đầu của các giải pháp Cloud.
+Làm quen với nhóm, giới thiệu kinh nghiệm backend và thống nhất cách phối hợp trong dự án; bắt đầu tìm hiểu dev log trong phát triển game.
 
 ## Công việc cần thực hiện trong tuần
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
-| Thứ Hai, 05/10/2026 | Làm quen với FCJ Vietnam, các thành viên trong nhóm, quy trình làm việc và những quy định trong thời gian thực tập. | 05/10/2026 | 05/10/2026 | FCJ onboarding information and team notes |
-| Thứ Ba, 06/10/2026 | Tìm hiểu cách nhóm trao đổi thông tin và thu thập tài liệu kỹ thuật. | 06/10/2026 | 06/10/2026 | Team working notes |
-| Thứ Tư, 07/10/2026 | Nghiên cứu nhu cầu doanh nghiệp và các yếu tố thúc đẩy việc ứng dụng dịch vụ điện toán đám mây. | 07/10/2026 | 07/10/2026 | [AWS Cloud overview](https://aws.amazon.com/what-is-cloud-computing/) |
-| Thứ Năm, 08/10/2026 | Quan sát cách nhóm tổ chức thông tin dự án và ghi chú kỹ thuật. | 08/10/2026 | 08/10/2026 | Team working notes |
-| Thứ Sáu, 09/10/2026 | Bước đầu tìm hiểu mối liên hệ giữa công nghệ Cloud, giải pháp AI và định hướng dự án FabricAdvisor AI. | 09/10/2026 | 09/10/2026 | FabricAdvisor AI project proposal |
+| Thứ Sáu, 23/10/2026 | Làm quen với các thành viên trong nhóm. | 23/10/2026 | 23/10/2026 | — |
+| Thứ Sáu, 23/10/2026 | Giới thiệu kỹ năng backend của bản thân. | 23/10/2026 | 23/10/2026 | — |
+| Thứ Sáu, 23/10/2026 | Thống nhất kênh liên lạc và lịch họp với nhóm. | 23/10/2026 | 23/10/2026 | — |
+| Thứ Sáu, 23/10/2026 | Nghiên cứu dev log trong quá trình phát triển game. | 23/10/2026 | 23/10/2026 | [Video tham khảo](https://www.youtube.com/watch?v=OsfylQuaYSE) |
 
 ## Kết quả đạt được trong tuần 1
-Làm quen với môi trường thực tập, cách phối hợp trong nhóm và bối cảnh ứng dụng các giải pháp Cloud. Hình thành hiểu biết ban đầu về dự án trước khi chuyển sang nghiên cứu kỹ thuật chuyên sâu hơn.
+Đã làm quen với các thành viên, chia sẻ kinh nghiệm backend và thống nhất cách liên lạc, lịch họp. Bắt đầu tìm hiểu cách ghi lại và chia sẻ quá trình phát triển game qua dev log.
