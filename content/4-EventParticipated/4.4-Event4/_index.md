@@ -69,6 +69,6 @@ The workshop showed how technical decisions connect with real enterprise operati
 
 ### Event Photos
 
-![Cloud Mastery x FCAJ 1](../../images/Event4.jpg)
+![Cloud Mastery x FCAJ 1](../../images/Event3.jpg)
 
-![Cloud Mastery x FCAJ 2](../../images/Event41.jpg)
+![Cloud Mastery x FCAJ 2](../../images/Event31.jpg)

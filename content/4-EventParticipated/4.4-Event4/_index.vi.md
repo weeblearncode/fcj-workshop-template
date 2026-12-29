@@ -69,6 +69,6 @@ Workshop giúp em hiểu cách kết nối kiến thức kỹ thuật với quy�
 
 ### Hình ảnh
 
-![Cloud Mastery x FCAJ 1](../../../images/Event4.jpg)
+![Cloud Mastery x FCAJ 1](../../../images/Event3.jpg)
 
-![Cloud Mastery x FCAJ 2](../../../images/Event41.jpg)
+![Cloud Mastery x FCAJ 2](../../../images/Event31.jpg)
