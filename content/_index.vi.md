@@ -10,7 +10,7 @@ chapter: false
 
 ### Thông tin sinh viên:
 
-&emsp; **Họ và tên:** Ngô Duy Khang
+&emsp; **Họ và tên:** Lê Nguyễn Thiên Phúc
 
 &emsp; **Trường:** FPT Greenwich
 
