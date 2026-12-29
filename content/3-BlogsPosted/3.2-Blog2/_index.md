@@ -14,77 +14,77 @@ pre: " <b> 3.2. </b> "
 
 **Publication platform:** AWS Study Group (Facebook Group)
 
-**Team contribution:** I researched the topic and prepared the article with my teammates. Hoàng Nguyễn, one of the team members, published the final post on AWS Study Group.
+**Team contribution:** I participated in researching the topic and developing the article content together with my team members. Hoàng Nguyễn, a member of our team, published the completed post on AWS Study Group.
 
 ## 1. Introduction
 
-Satellites gather images and other valuable information about Earth, but that data becomes useful only after it reaches a ground station. A conventional setup requires antennas, specialized transmit-and-receive equipment, and skilled operators. The upfront cost can therefore be a major obstacle for startups and research groups.
+Satellites continuously collect images and important data about the Earth. However, the practical value of this information can only be realized when it is successfully transmitted to ground stations. Traditionally, establishing satellite communication capabilities requires investment in antenna systems, specialized transmitting and receiving equipment, and experienced operating personnel. For startups and research teams, the initial infrastructure cost can be a significant barrier.
 
-AWS Ground Station is a managed offering that supplies ground infrastructure for direct satellite communication. Organizations can reserve antenna time as needed and send the captured data into AWS for storage, processing, and analysis.
+AWS Ground Station is a managed service that provides ground station infrastructure for direct communication with satellites. Organizations can schedule antenna access according to their needs and transfer the received data directly into the AWS ecosystem for storage, processing, and analysis.
 
 ## 2. Overall Architecture
 
-A common data path looks like this:
+A typical data flow can be described as:
 
 **Satellite → AWS Ground Station Antenna → Amazon S3 or Amazon EC2 → Data Processing and Analysis**
 
 The main components include:
 
-- **Satellite:** Sends a signal when it passes through an antenna's coverage area.
-- **AWS Ground Station:** Receives satellite transmissions and routes the data to resources configured in the user's AWS account.
-- **Amazon S3:** Works well for retaining data and processing it in batches after a contact session ends.
-- **Amazon EC2:** Can receive and process data in real time while a contact session is underway.
+- **Satellite:** Transmits signals to a ground station when it passes within the coverage area of an antenna.
+- **AWS Ground Station:** Acts as the ground station infrastructure, receiving satellite signals and directing the data to resources configured in the user's AWS account.
+- **Amazon S3:** Suitable for long-term storage and batch processing after a communication session has been completed.
+- **Amazon EC2:** Supports scenarios that require data to be received and processed in real time during an active communication session.
 
-This design brings satellite data into AWS, where applications can store it and perform the processing and analysis they need.
+This architecture allows satellite data to be transferred into AWS services, where applications can store, process, and analyze the information according to their requirements.
 
 ## 3. Operational Workflow
 
-A typical AWS Ground Station workflow consists of these steps:
+The typical workflow for using AWS Ground Station includes the following steps:
 
-1. **Satellite Onboarding:** Register the satellite and connect its details to the AWS service.
-2. **Mission Profile Configuration:** Define the technical settings needed for a communication session.
-3. **Contact Scheduling:** Reserve antenna time according to the satellite's orbit and its predicted pass over an available station.
-4. **Data Reception:** The antenna captures the signal and forwards the data to the selected AWS resources.
-5. **Application Processing:** Analyze the incoming data for its intended use, such as processing Earth-observation imagery.
+1. **Satellite Onboarding:** Register and integrate the satellite's information with the AWS system.
+2. **Mission Profile Configuration:** Create a mission profile containing the technical parameters and configurations required for communication sessions.
+3. **Contact Scheduling:** Schedule antenna access based on the satellite's orbit and its expected passes over an available ground station.
+4. **Data Reception:** The antenna system receives the satellite signal and transfers the data to the configured AWS resources.
+5. **Application Processing:** Process and analyze the received data for specific applications, such as Earth observation image processing.
 
-This sequence helps organizations arrange contacts and make the resulting satellite data available to their cloud applications.
+Following this workflow helps organizations prepare communication sessions and connect the received satellite data with their cloud-based applications.
 
 ## 4. Infrastructure Choice: Building a Ground Station or Using a Cloud Service?
 
 **Building an independent ground station:**
 
-Owning a ground station gives an organization more control over its equipment, location, and schedule. It also brings substantial upfront capital expenditure (CapEx), ongoing maintenance, staffing needs, and extra work to extend coverage to other regions.
+Building a ground station provides greater control over equipment, geographical location, and operating schedules. However, this approach requires substantial initial capital expenditure (CapEx), regular maintenance, dedicated operating personnel, and additional effort when expanding coverage to different geographical regions.
 
 **Using AWS Ground Station:**
 
-With AWS Ground Station, users can book antenna access flexibly without operating physical antenna infrastructure themselves. The service also connects directly to cloud storage and processing options.
+AWS Ground Station provides flexible antenna scheduling and removes the need for users to independently manage physical antenna infrastructure. It also enables direct integration with cloud-based storage and data processing services.
 
-Users should still check station locations, supported frequency ranges, and available contact times to see whether the service fits their mission.
+However, users still need to evaluate the locations of available ground stations, supported frequency bands, and antenna scheduling availability to determine whether the service can meet their mission requirements.
 
 ## 5. Practical Applications and Implementation Considerations
 
-Potential uses for AWS Ground Station include Earth observation, weather science, environmental tracking, precision farming, and research.
+AWS Ground Station is suitable for several fields, including Earth observation, meteorology, environmental monitoring, precision agriculture, and scientific research.
 
-For instance, imagery collected during a contact can feed an automated pipeline that flags possible flood zones or tracks changes in forest cover.
+For example, satellite imagery received from a communication session can be integrated into an automated processing workflow to identify potential flood-affected areas or monitor changes in forest coverage.
 
-Teams planning an implementation should account for the following:
+To ensure a successful implementation, teams should consider the following factors:
 
-- Obtain the necessary radio-frequency licenses and schedule enough time for satellite onboarding.
-- Understand any fees for cancelling a contact shortly before it begins.
-- Estimate expected data volume carefully because each satellite pass has a limited contact window.
-- Use encryption, IAM permissions, and monitoring to protect data and follow the state of each contact.
+- Complete the required radio frequency licensing procedures and allow sufficient time for satellite onboarding.
+- Review the pricing policies associated with cancelling scheduled communication sessions at short notice.
+- Estimate the amount of data that can be transmitted accurately, since each satellite pass provides a limited contact window.
+- Establish data encryption, IAM access controls, and monitoring mechanisms to track the status of each communication session.
 
-Taking these points into account helps organizations schedule contacts and handle the operational and security needs of satellite data collection.
+These considerations help organizations plan communication sessions effectively and manage the operational and security requirements of satellite data acquisition.
 
 ## 6. Conclusion
 
-AWS Ground Station lets technical and research teams spend more effort using satellite data and less effort maintaining physical ground stations.
+AWS Ground Station enables engineering and research teams to focus their resources on extracting value from satellite data instead of maintaining physical ground station infrastructure.
 
-The service also shows that cloud computing can support more than websites and standard enterprise systems. It can connect to equipment in space and bring satellite information into cloud-based processing and analysis.
+The service demonstrates that cloud computing is not limited to web applications or conventional enterprise workloads. It can also extend to systems operating beyond Earth, providing an effective connection between satellites and cloud-based data processing environments.
 
 ## Publication
 
-Hoàng Nguyễn from our team published the article on AWS Study Group.
+The article was published on AWS Study Group by Hoàng Nguyễn, a member of our team.
 
 [View the published Facebook post](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2382617192503239/)
 

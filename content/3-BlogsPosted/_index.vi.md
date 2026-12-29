@@ -6,16 +6,16 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Trong thời gian thực tập, em cùng các thành viên trong nhóm đã nghiên cứu và biên soạn một số chủ đề về AWS cùng các công nghệ liên quan. Các bài viết kỹ thuật này được chia sẻ trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj).
+Phần này giới thiệu các bài viết kỹ thuật được đăng tải trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) trong quá trình thực tập. Các bài viết là kết quả của hoạt động nghiên cứu, trao đổi và phát triển nội dung mà em cùng các thành viên trong nhóm phối hợp thực hiện về AWS và những chủ đề công nghệ liên quan.
 
 ### [Blog 1 - AWS FAULT INJECTION SERVICE: NÂNG CAO KHẢ NĂNG CHỊU LỖI THÔNG QUA CHAOS ENGINEERING CÓ KIỂM SOÁT](3.1-Blog1/)
 
-Bài viết trình bày cách AWS Fault Injection Service (AWS FIS) hỗ trợ đánh giá độ bền vững của ứng dụng bằng cách tạo ra sự cố trong phạm vi được kiểm soát. Nội dung bao quát các thành phần kiến trúc, các bước chạy thử, tiêu chí chọn môi trường, tình huống ứng dụng và biện pháp hạn chế rủi ro khi thực hành Chaos Engineering.
+Bài viết tìm hiểu AWS Fault Injection Service (AWS FIS), một dịch vụ được quản lý của AWS giúp kiểm tra khả năng chịu lỗi của ứng dụng thông qua các thử nghiệm mô phỏng sự cố có kiểm soát. Nội dung giới thiệu kiến trúc tổng thể, quy trình thực hiện thử nghiệm, cách lựa chọn môi trường, các ứng dụng thực tế và những lưu ý về an toàn khi triển khai Chaos Engineering.
 
 ### [Blog 2 - AWS GROUND STATION: TỐI ƯU HÓA VIỆC THU NHẬN VÀ XỬ LÝ DỮ LIỆU VỆ TINH TRÊN NỀN TẢNG ĐIỆN TOÁN ĐÁM MÂY](3.2-Blog2/)
 
-Bài viết giới thiệu AWS Ground Station như một dịch vụ cung cấp hạ tầng mặt đất để kết nối với vệ tinh. Bài viết mô tả luồng kiến trúc và vận hành, so sánh các lựa chọn hạ tầng, nêu một số ứng dụng và tổng hợp những điểm cần cân nhắc khi đưa dữ liệu vệ tinh lên AWS để xử lý.
+Bài viết giới thiệu AWS Ground Station, dịch vụ được quản lý cung cấp hạ tầng trạm mặt đất để giao tiếp với vệ tinh. Nội dung trình bày kiến trúc tổng thể, quy trình hoạt động, lựa chọn hạ tầng, ứng dụng thực tế và những lưu ý quan trọng khi thu nhận, xử lý dữ liệu vệ tinh trên AWS.
 
 ### [Blog 3 - AMAZON BRAKET: TIẾP CẬN TÍNH TOÁN LƯỢNG TỬ TRÊN NỀN TẢNG ĐIỆN TOÁN ĐÁM MÂY](3.3-Blog3/)
 
-Bài viết khám phá Amazon Braket, dịch vụ đám mây của AWS cho phép người dùng thử nghiệm các công nghệ lượng tử. Nội dung giải thích kiến trúc, quy trình xây dựng và chạy tác vụ, cách làm việc với simulator và bộ xử lý lượng tử (QPU), đồng thời đề cập đến việc chọn thiết bị, các hướng ứng dụng và những điều cần lưu ý khi sử dụng tài nguyên này.
+Bài viết tìm hiểu Amazon Braket, dịch vụ của AWS cung cấp khả năng tiếp cận các công nghệ tính toán lượng tử thông qua nền tảng đám mây. Nội dung trình bày kiến trúc tổng thể, quy trình phát triển và thực thi các tác vụ lượng tử, cũng như cách sử dụng trình mô phỏng lượng tử và bộ xử lý lượng tử (QPU). Bài viết cũng đề cập đến việc lựa chọn thiết bị, các ứng dụng thực tiễn và những lưu ý quan trọng khi sử dụng tài nguyên tính toán lượng tử.
