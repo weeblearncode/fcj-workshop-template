@@ -28,8 +28,6 @@ Trong giai đoạn cuối của kỳ thực tập, nhóm đã triển khai thàn
 
 **Tuần 2:** [Nghiên cứu dịch vụ AWS và thực hành kết nối mạng Cloud](1.2-week2/)
 
-**Tuần 3:** [Rà soát tài nguyên AWS và quản lý chi phí Cloud](1.3-week3/)
-
 **Tuần 4:** [Tìm hiểu tổng quan dự án FabricAdvisor AI](1.4-week4/)
 
 **Tuần 5:** [Chuẩn bị dữ liệu vải mẫu và tài liệu bàn giao cơ sở dữ liệu](1.5-week5/)

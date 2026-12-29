@@ -28,8 +28,6 @@ By the final stage of the internship, the team had successfully deployed FabricA
 
 **Week 2:** [Researching AWS Services and Practicing Cloud Networking](1.2-week2/)
 
-**Week 3:** [Reviewing AWS Resources and Cloud Cost Management](1.3-week3/)
-
 **Week 4:** [Understanding the FabricAdvisor AI Project](1.4-week4/)
 
 **Week 5:** [Preparing Sample Fabric Data and Database Handover](1.5-week5/)
