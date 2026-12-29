@@ -10,11 +10,11 @@ chapter: false
 
 ### Student Information:
 
-&emsp; **Full Name:** Ngo Duy Khang
+&emsp; **Full Name:** Lê Nguyễn Thiên Phúc
 
 &emsp; **University:** FPT Greenwich
 
-&emsp; **Major:** Information Technology (IT)
+&emsp; **Major:** Computer Science
 
 &emsp; **Class:** Computing
 
