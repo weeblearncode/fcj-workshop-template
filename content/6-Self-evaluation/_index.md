@@ -6,36 +6,39 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services (AWS)** from **October 3, 2026, to December 31, 2026**, I had the opportunity to develop my professional knowledge, improve my technical skills, and gain practical experience in a real-world working environment.
+During the internship, I was responsible for the Backend and AI controller areas. My work covered server-side components, database design, APIs, AI integration, system testing, deployment, and technical documentation. The worklog records a progression from team coordination and technology selection to backend prototyping, implementation, integration, deployment, and final documentation.
 
-Throughout this period, I participated in learning activities, technical workshops, and project-related tasks involving AWS Cloud and Artificial Intelligence. These experiences helped me gain a better understanding of modern technologies, improve my ability to work independently and collaboratively, and become more familiar with professional working practices.
-
-In terms of work ethic, I consistently demonstrated responsibility, discipline, and a willingness to learn. I also made efforts to communicate effectively, collaborate with others, and complete assigned tasks to the best of my ability.
-
-To objectively reflect on my internship performance, I evaluated myself based on the following criteria:
+I evaluated my performance using the following criteria:
 
 | No. | Criteria | Description | Good | Fair | Average |
 | --- | --- | --- | :---: | :---: | :---: |
-| 1 | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, and proficiency with relevant tools. | ☐ | ✅ | ☐ |
-| 2 | **Ability to learn** | Ability to acquire new knowledge, adapt to new technologies, and learn independently. | ✅ | ☐ | ☐ |
-| 3 | **Proactiveness** | Taking initiative, actively seeking information, and completing tasks without constant supervision. | ✅ | ☐ | ☐ |
-| 4 | **Sense of responsibility** | Completing assigned tasks responsibly and making efforts to ensure work quality. | ✅ | ☐ | ☐ |
-| 5 | **Discipline** | Following schedules, instructions, rules, and established work processes. | ✅ | ☐ | ☐ |
-| 6 | **Progressive mindset** | Being open to feedback, willing to learn from mistakes, and continuously improving. | ✅ | ☐ | ☐ |
-| 7 | **Communication** | Expressing ideas, exchanging information, and reporting work clearly. | ☐ | ✅ | ☐ |
-| 8 | **Teamwork** | Cooperating with colleagues, sharing information, and contributing to team activities. | ✅ | ☐ | ☐ |
-| 9 | **Professional conduct** | Demonstrating respect, positive attitudes, and appropriate behavior in the workplace. | ✅ | ☐ | ☐ |
-| 10 | **Problem-solving skills** | Identifying problems, analyzing possible solutions, and handling challenges effectively. | ☐ | ✅ | ☐ |
-| 11 | **Contribution to project/team** | Participating in project activities, completing assigned responsibilities, and supporting team objectives. | ✅ | ☐ | ☐ |
-| 12 | **Overall** | General evaluation of my performance, attitude, and development throughout the internship. | ☐ | ✅ | ☐ |
+| 1 | **Professional knowledge & skills** | Backend, API, database, AI controller knowledge and practical application. | ✅ | ☐ | ☐ |
+| 2 | **Ability to learn** | Actively researched architecture, technologies, devlogs, and supporting topics. | ✅ | ☐ | ☐ |
+| 3 | **Proactiveness** | Independently explored, prototyped, troubleshot, and completed assigned work. | ✅ | ☐ | ☐ |
+| 4 | **Sense of responsibility** | Maintained progress on backend, AI, and documentation responsibilities. | ✅ | ☐ | ☐ |
+| 5 | **Discipline** | Followed the team schedule and completed worklog milestones. | ✅ | ☐ | ☐ |
+| 6 | **Progressive mindset** | Reviewed results, fixed defects, and added error handling and logging. | ✅ | ☐ | ☐ |
+| 7 | **Communication** | Discussed and aligned technical decisions with team members. | ☐ | ✅ | ☐ |
+| 8 | **Teamwork** | Coordinated scope, technology, frontend integration, and deployment activities. | ✅ | ☐ | ☐ |
+| 9 | **Professional conduct** | Recorded progress, reviewed outcomes, and delivered technical documentation. | ✅ | ☐ | ☐ |
+| 10 | **Problem-solving skills** | Tested APIs and AI components, identified faults, and implemented fixes. | ✅ | ☐ | ☐ |
+| 11 | **Contribution to project/team** | Built backend components, database structures, APIs, AI control, and deployment documentation. | ✅ | ☐ | ☐ |
+| 12 | **Overall** | Successfully completed the Backend and AI controller responsibilities. | ✅ | ☐ | ☐ |
 
-### Needs Improvement
+### Achievements
 
-Although I achieved positive results in several areas, I recognize that there are still aspects I need to improve:
+* **From research to implementation:** I studied backend architecture, API design, databases, and the AI controller role before creating a prototype.
+* **Core implementation:** I contributed to database design, basic API development, AI controller implementation, and response-field completion.
+* **Testing and debugging:** I tested APIs and the AI controller, fixed defects, and added error handling and logging.
+* **System integration:** I connected the backend to the frontend, ran local system tests, and resolved integration issues.
+* **Deployment:** I prepared deployment resources and configuration, deployed the database and backend, and tested the AI controller after deployment.
+* **Technical documentation:** I wrote backend, API, and database documentation together with setup and deployment instructions.
 
-* **Professional knowledge and technical skills:** Continue strengthening my understanding of AWS Cloud, Artificial Intelligence, and programming through further study and practical exercises.
-* **Communication skills:** Improve my ability to express technical ideas clearly, communicate confidently, and report work more effectively.
-* **Problem-solving skills:** Develop stronger analytical thinking, investigate technical issues more systematically, and become more confident in proposing solutions.
-* **Practical experience:** Gain more hands-on experience with real-world projects to improve my ability to apply theoretical knowledge.
+### Areas for Improvement
 
-Overall, I consider my internship a valuable learning experience. I have developed a stronger sense of responsibility, improved my ability to learn independently, and gained useful insights into professional working environments. I will continue working on my weaknesses and building the knowledge and skills necessary for my future career.
+* **Testing process:** Develop a more systematic test suite instead of relying mainly on targeted manual tests.
+* **Operational documentation:** Describe error handling, logs, environment configuration, and recovery procedures more clearly.
+* **Performance evaluation:** Consider response time, load, resource limits, and stability for APIs and AI components.
+* **Technical communication:** Report progress and issues more concisely and record technical decisions for the team.
+
+Overall, I believe I completed the work assigned to the Backend and AI controller role. In addition to technical knowledge, I improved my teamwork, problem-solving, and documentation practices. I will continue strengthening testing, system monitoring, and backend operations in future work.

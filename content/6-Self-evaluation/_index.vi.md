@@ -6,36 +6,39 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong thời gian thực tập tại **Amazon Web Services (AWS)** từ ngày **03/10/2026 đến ngày 31/12/2026**, em đã có cơ hội phát triển kiến thức chuyên môn, nâng cao kỹ năng kỹ thuật và tích lũy kinh nghiệm thực tế trong môi trường làm việc chuyên nghiệp.
+Trong giai đoạn thực tập, em phụ trách mảng Backend và AI controller, với mục tiêu xây dựng các thành phần phía máy chủ, kết nối mô hình AI và hoàn thiện quy trình triển khai cùng tài liệu kỹ thuật. Các công việc được ghi trong worklog cho thấy em đã trải qua toàn bộ tiến trình, từ làm quen nhóm, thống nhất công nghệ, dựng backend thử nghiệm, thiết kế database, xây API và AI controller đến tích hợp, triển khai và hoàn thiện tài liệu.
 
-Trong quá trình này, em đã tham gia các hoạt động học tập, workshop công nghệ và những công việc liên quan đến dự án về AWS Cloud và Trí tuệ nhân tạo (AI). Những trải nghiệm này giúp em hiểu rõ hơn về các công nghệ hiện đại, cải thiện khả năng làm việc độc lập cũng như phối hợp với người khác, đồng thời làm quen hơn với quy trình làm việc chuyên nghiệp.
-
-Về thái độ làm việc, em luôn cố gắng thể hiện tinh thần trách nhiệm, tính kỷ luật và sự chủ động trong học tập. Bên cạnh đó, em cũng nỗ lực cải thiện khả năng giao tiếp, phối hợp với mọi người và hoàn thành các nhiệm vụ được giao với chất lượng tốt nhất.
-
-Để đánh giá khách quan quá trình thực tập của bản thân, em tự đánh giá dựa trên các tiêu chí sau:
+Để đánh giá kết quả của bản thân, em sử dụng các tiêu chí sau:
 
 | STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
 | --- | --- | --- | :---: | :---: | :---: |
-| 1 | **Kiến thức chuyên môn và kỹ năng** | Hiểu biết về lĩnh vực chuyên môn, khả năng vận dụng kiến thức vào thực tế và sử dụng các công cụ liên quan. | ☐ | ✅ | ☐ |
-| 2 | **Khả năng học hỏi** | Khả năng tiếp thu kiến thức mới, thích nghi với công nghệ mới và tự học. | ✅ | ☐ | ☐ |
-| 3 | **Tính chủ động** | Chủ động tìm hiểu thông tin, thực hiện công việc và không phụ thuộc hoàn toàn vào sự hướng dẫn. | ✅ | ☐ | ☐ |
-| 4 | **Tinh thần trách nhiệm** | Có trách nhiệm với nhiệm vụ được giao và luôn cố gắng đảm bảo chất lượng công việc. | ✅ | ☐ | ☐ |
-| 5 | **Tính kỷ luật** | Tuân thủ thời gian, hướng dẫn, nội quy và quy trình làm việc. | ✅ | ☐ | ☐ |
-| 6 | **Tinh thần cầu tiến** | Sẵn sàng tiếp nhận góp ý, học hỏi từ sai sót và không ngừng hoàn thiện bản thân. | ✅ | ☐ | ☐ |
-| 7 | **Kỹ năng giao tiếp** | Khả năng trình bày ý tưởng, trao đổi thông tin và báo cáo công việc rõ ràng. | ☐ | ✅ | ☐ |
-| 8 | **Kỹ năng làm việc nhóm** | Khả năng phối hợp với đồng nghiệp, chia sẻ thông tin và tham gia các hoạt động nhóm. | ✅ | ☐ | ☐ |
-| 9 | **Tác phong chuyên nghiệp** | Thể hiện thái độ tôn trọng, tích cực và cách ứng xử phù hợp trong môi trường làm việc. | ✅ | ☐ | ☐ |
-| 10 | **Kỹ năng giải quyết vấn đề** | Khả năng nhận diện vấn đề, phân tích các phương án và xử lý những khó khăn phát sinh. | ☐ | ✅ | ☐ |
-| 11 | **Đóng góp cho dự án/nhóm** | Tham gia các hoạt động của dự án, hoàn thành trách nhiệm được giao và hỗ trợ mục tiêu chung của nhóm. | ✅ | ☐ | ☐ |
-| 12 | **Đánh giá tổng thể** | Đánh giá chung về hiệu quả công việc, thái độ và sự phát triển của bản thân trong suốt quá trình thực tập. | ☐ | ✅ | ☐ |
+| 1 | **Kiến thức chuyên môn và kỹ năng** | Kiến thức backend, API, database, AI controller và khả năng vận dụng vào dự án. | ✅ | ☐ | ☐ |
+| 2 | **Khả năng học hỏi** | Chủ động tìm hiểu kiến trúc, công nghệ, dev log và các chủ đề hỗ trợ cho dự án. | ✅ | ☐ | ☐ |
+| 3 | **Tính chủ động** | Chủ động nghiên cứu, thử nghiệm, xử lý lỗi và hoàn thiện từng phần công việc. | ✅ | ☐ | ☐ |
+| 4 | **Tinh thần trách nhiệm** | Duy trì tiến độ cho các công việc backend, AI và tài liệu được phụ trách. | ✅ | ☐ | ☐ |
+| 5 | **Tính kỷ luật** | Làm việc theo lịch nhóm, hoàn thành từng mốc trong worklog và thống nhất công nghệ với đội. | ✅ | ☐ | ☐ |
+| 6 | **Tinh thần cầu tiến** | Rà soát kết quả, sửa lỗi và bổ sung xử lý lỗi, ghi log sau mỗi giai đoạn thử nghiệm. | ✅ | ☐ | ☐ |
+| 7 | **Kỹ năng giao tiếp** | Trình bày, trao đổi và thống nhất công việc kỹ thuật với các thành viên trong nhóm. | ☐ | ✅ | ☐ |
+| 8 | **Kỹ năng làm việc nhóm** | Phối hợp chốt đề tài, công nghệ, tích hợp frontend và triển khai hệ thống. | ✅ | ☐ | ☐ |
+| 9 | **Tác phong chuyên nghiệp** | Chủ động ghi nhận công việc, rà soát kết quả và hoàn thiện tài liệu kỹ thuật. | ✅ | ☐ | ☐ |
+| 10 | **Kỹ năng giải quyết vấn đề** | Kiểm thử API, tìm và sửa lỗi backend, AI controller cùng lỗi tích hợp. | ✅ | ☐ | ☐ |
+| 11 | **Đóng góp cho dự án/nhóm** | Xây dựng backend, database, API, AI controller, tài liệu kiến trúc và hướng dẫn triển khai. | ✅ | ☐ | ☐ |
+| 12 | **Đánh giá tổng thể** | Kết quả thực hiện trọn vẹn phần phụ trách, từ phân tích đến triển khai và tài liệu. | ✅ | ☐ | ☐ |
+
+### Những điểm đã đạt được
+
+* **Từ nghiên cứu đến thực hành:** Em tìm hiểu kiến trúc backend, API, database và vai trò của AI controller trước khi xây dựng prototype.
+* **Hoàn thiện các thành phần kỹ thuật:** Em tham gia thiết kế database, viết API cơ bản, dựng AI controller và hoàn thiện các trường dữ liệu trả về.
+* **Kiểm thử và sửa lỗi:** Em kiểm thử API cùng AI controller, phát hiện lỗi, bổ sung xử lý ngoại lệ và ghi log để thuận tiện theo dõi.
+* **Tích hợp hệ thống:** Em kết nối backend với frontend, kiểm thử local và sửa các vấn đề xuất hiện trong quá trình tích hợp.
+* **Triển khai:** Em chuẩn bị tài nguyên, cấu hình triển khai, triển khai database và backend, sau đó kết nối AI controller để kiểm thử.
+* **Hoàn thiện tài liệu:** Em viết tài liệu kiến trúc backend, API, database cùng hướng dẫn cài đặt và triển khai, sau đó rà soát lần cuối.
 
 ### Những điểm cần cải thiện
 
-Bên cạnh những kết quả tích cực đã đạt được, em nhận thấy bản thân vẫn còn một số khía cạnh cần tiếp tục cải thiện:
+* **Quy trình kiểm thử:** Cần xây dựng bộ test có hệ thống hơn thay vì chủ yếu kiểm thử theo từng tình huống.
+* **Tài liệu vận hành:** Cần mô tả rõ hơn quy trình xử lý lỗi, log, cấu hình môi trường và phục hồi khi hệ thống gặp sự cố.
+* **Khả năng đánh giá hiệu năng:** Cần quan tâm nhiều hơn đến tải, thời gian phản hồi, giới hạn tài nguyên và độ ổn định của API cùng mô hình AI.
+* **Giao tiếp kỹ thuật:** Cần trình bày tiến độ và vấn đề phát sinh ngắn gọn hơn, đồng thời ghi lại quyết định kỹ thuật để cả nhóm dễ theo dõi.
 
-* **Kiến thức chuyên môn và kỹ năng kỹ thuật:** Tiếp tục củng cố kiến thức về AWS Cloud, Trí tuệ nhân tạo và lập trình thông qua việc học tập và thực hành nhiều hơn.
-* **Kỹ năng giao tiếp:** Cải thiện khả năng trình bày các vấn đề chuyên môn, giao tiếp tự tin và báo cáo công việc hiệu quả hơn.
-* **Kỹ năng giải quyết vấn đề:** Phát triển tư duy phân tích, tìm hiểu nguyên nhân của các vấn đề kỹ thuật một cách có hệ thống và tự tin hơn khi đề xuất giải pháp.
-* **Kinh nghiệm thực tế:** Tích lũy thêm kinh nghiệm thông qua việc tham gia các dự án thực tế để nâng cao khả năng vận dụng kiến thức lý thuyết.
-
-Nhìn chung, em đánh giá kỳ thực tập là một trải nghiệm học tập có giá trị. Em đã nâng cao tinh thần trách nhiệm, cải thiện khả năng tự học và tích lũy thêm những hiểu biết hữu ích về môi trường làm việc chuyên nghiệp. Trong thời gian tới, em sẽ tiếp tục khắc phục những hạn chế và trau dồi kiến thức, kỹ năng cần thiết để phục vụ cho định hướng nghề nghiệp của bản thân.
+Nhìn chung, em đánh giá bản thân đã hoàn thành trọn vẹn các mốc công việc dành cho vai trò Backend và AI controller. Bên cạnh kiến thức kỹ thuật, em cũng cải thiện cách làm việc nhóm, xử lý vấn đề và hoàn thiện tài liệu triển khai. Trong thời gian tiếp theo, em sẽ tiếp tục củng cố kiểm thử, giám sát hệ thống và khả năng vận hành backend trong môi trường thực tế.
