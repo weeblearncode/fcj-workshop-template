@@ -18,7 +18,7 @@ pre: " <b> 3.3. </b> "
 
 ## 1. Giới thiệu
 
-Tính toán lượng tử thường được gắn với hình ảnh phòng thí nghiệm chuyên sâu và hạ tầng phần cứng có chi phí rất cao. Trong thực tế, việc làm quen với lĩnh vực này không nhất thiết đòi hỏi phải sở hữu máy tính lượng tử riêng.
+Tính toán lượng tử thường gắn liền với phòng thí nghiệm chuyên sâu và hạ tầng phần cứng có chi phí cao. Tuy nhiên, để bắt đầu tìm hiểu lĩnh vực này, người dùng không nhất thiết phải sở hữu máy tính lượng tử riêng.
 
 Amazon Braket cung cấp khả năng truy cập theo nhu cầu (on-demand) vào các trình mô phỏng (simulators) và bộ xử lý lượng tử (QPUs). Nhờ đó, lập trình viên, sinh viên và nhà nghiên cứu có thể xây dựng thuật toán, thực thi thử nghiệm và đối chiếu kết quả trong một môi trường thống nhất.
 
