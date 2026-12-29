@@ -14,65 +14,65 @@ pre: " <b> 3.3. </b> "
 
 **Publication platform:** AWS Study Group (Facebook Group)
 
-**Team contribution:** I participated in researching the topic and developing the article content together with my team members. Hoàng Nguyễn, a member of our team, published the completed post on AWS Study Group.
+**Team contribution:** I worked with my teammates to research the subject and prepare the article. Hoàng Nguyễn, one of our team members, posted the completed article on AWS Study Group.
 
 ## 1. Introduction
 
-Quantum computing is often associated with specialized laboratories and expensive hardware infrastructure. However, becoming familiar with this field does not necessarily require owning a quantum computer.
+Quantum computing is commonly linked to specialized labs and costly equipment. However, people can begin learning about the field without purchasing a quantum computer.
 
-Amazon Braket provides on-demand access to quantum simulators and quantum processing units (QPUs). This allows developers, students, and researchers to build algorithms, run experiments, and compare results within a unified environment.
+Amazon Braket offers on-demand access to quantum simulators and quantum processing units (QPUs). Developers, students, and researchers can use one environment to create algorithms, run experiments, and compare their outcomes.
 
 ## 2. Overall Architecture
 
-The basic operational flow is:
+The main workflow can be represented as:
 
 **Notebook or Braket SDK → Amazon Braket → Simulator or QPU → Results stored in Amazon S3**
 
 The main components include:
 
-- **Notebook / Braket SDK:** The environment where users write code and submit computational requests.
-- **Amazon Braket:** Receives quantum tasks and coordinates their execution on the selected target device.
-- **Simulator:** Simulates quantum circuits using classical computing infrastructure, making it suitable for early development and testing.
-- **QPU:** Physical quantum hardware operated by third-party providers.
-- **Amazon S3:** Stores task outputs for further analysis and review.
+- **Notebook / Braket SDK:** Where users implement code and submit computing requests.
+- **Amazon Braket:** Accepts quantum tasks and dispatches them to the chosen device.
+- **Simulator:** Uses classical computing resources to model quantum circuits, which is useful during early development and testing.
+- **QPU:** A physical quantum processor run by an external provider.
+- **Amazon S3:** Keeps task results for later review and analysis.
 
-This architecture provides a unified workflow for developing quantum circuits, executing tasks, and collecting results.
+This setup brings circuit development, task execution, and result collection into a single workflow.
 
 ## 3. Operational Workflow
 
-A typical Amazon Braket workflow includes the following steps:
+Users typically work with Amazon Braket through these stages:
 
-1. **Build a quantum circuit:** Implement the algorithm in Python using the Braket SDK.
-2. **Test locally:** Run the circuit on a local simulator to verify its logic.
-3. **Submit a task:** Select the target device and submit a quantum task through Amazon Braket.
-4. **Queue and execution:** Wait for the required resources to become available, particularly when using a QPU.
-5. **Retrieve results:** Read the output data stored in Amazon S3 for evaluation and analysis.
+1. **Create a quantum circuit:** Write the algorithm in Python with the Braket SDK.
+2. **Run a local test:** Check the circuit's logic with a local simulator.
+3. **Submit a quantum task:** Choose a target device and send the task through Amazon Braket.
+4. **Wait for execution:** Allow time for resources to become available, especially for QPU jobs.
+5. **Collect the results:** Retrieve the output from Amazon S3 and examine it.
 
-Following this process allows users to validate their algorithms before moving to more resource-intensive quantum hardware.
+This process gives users a chance to check their algorithms before moving to quantum hardware that requires more resources.
 
 ## 4. Device Selection: Simulator or QPU?
 
 **Simulator:**
 
-A simulator is suitable for learning, debugging, and validating quantum algorithms because it can provide relatively fast feedback. However, as the number of qubits increases, the computational and memory requirements of simulation can grow rapidly.
+A simulator is useful for learning, debugging, and checking quantum algorithms, with feedback often available fairly quickly. Its compute and memory demands can rise sharply as the qubit count grows.
 
 **QPU:**
 
-A QPU executes quantum circuits on physical quantum hardware. This makes it possible to observe the effects of quantum noise and hardware constraints. Results may differ from simulator outputs, and queue waiting times are often longer. Therefore, circuits should be carefully tested on simulators before being submitted to a QPU.
+A QPUs run circuits on physical quantum devices, so users can observe quantum noise and hardware limitations. The output may not match a simulator, and jobs can spend longer waiting in a queue. For this reason, circuits should first be checked carefully with simulators.
 
 ## 5. Practical Applications and Implementation Considerations
 
-Amazon Braket is useful for educational activities, optimization research, computational chemistry, and material simulation. Nevertheless, most applications are still experimental, and quantum computing has not replaced classical computers for general-purpose tasks.
+Amazon Braket can support education, optimization studies, computational chemistry, and material simulation. Most of these uses remain experimental, and quantum systems are not a replacement for classical computers in general-purpose work.
 
-Several considerations should be taken into account when implementing experiments:
+When planning an experiment, teams should keep several points in mind:
 
-- Estimate costs before running tasks on QPUs and configure budget alerts.
-- Consider compliance and data security because QPU tasks are processed on infrastructure operated by third-party providers.
-- Review the available device catalog and documentation before each experiment, as device availability and support may change over time.
+- Forecast QPU task costs and set budget notifications before running jobs.
+- Review compliance and data-protection requirements because third-party providers operate the infrastructure that processes QPU tasks.
+- Check the device catalog and current documentation for each experiment because availability and supported features can change.
 
 ## 6. Conclusion
 
-Amazon Braket provides a practical way to explore quantum computing without having to bear the initial cost of building dedicated hardware infrastructure. Starting with small circuits on simulators, understanding result distributions, and then moving to experiments on real quantum hardware can help teams establish a solid foundation while the technology continues to mature.
+Amazon Braket makes it possible to explore quantum computing without first paying to build dedicated hardware. Teams can start with small simulator circuits, study the output distributions, and then try physical devices to build experience as the technology develops.
 
 ## Publication
 

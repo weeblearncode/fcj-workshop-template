@@ -14,65 +14,65 @@ pre: " <b> 3.3. </b> "
 
 **Nền tảng đăng tải:** AWS Study Group (Facebook Group)
 
-**Đóng góp của nhóm:** Em tham gia nghiên cứu chủ đề và xây dựng nội dung bài viết cùng các thành viên trong nhóm. Hoàng Nguyễn, một thành viên trong nhóm, là người đăng bài viết hoàn chỉnh lên AWS Study Group.
+**Đóng góp của nhóm:** Em phối hợp cùng các thành viên nghiên cứu chủ đề và biên soạn nội dung. Hoàng Nguyễn, thành viên trong nhóm, đã đăng bài hoàn chỉnh lên AWS Study Group.
 
 ## 1. Giới thiệu
 
-Tính toán lượng tử thường được gắn với hình ảnh phòng thí nghiệm chuyên sâu và hạ tầng phần cứng có chi phí rất cao. Trong thực tế, việc làm quen với lĩnh vực này không nhất thiết đòi hỏi phải sở hữu máy tính lượng tử riêng.
+Điện toán lượng tử thường gắn liền với phòng thí nghiệm chuyên dụng và thiết bị đắt đỏ. Tuy nhiên, người mới tìm hiểu lĩnh vực này không cần phải tự sở hữu một máy tính lượng tử.
 
-Amazon Braket cung cấp khả năng truy cập theo nhu cầu (on-demand) vào các trình mô phỏng (simulators) và bộ xử lý lượng tử (QPUs). Nhờ đó, lập trình viên, sinh viên và nhà nghiên cứu có thể xây dựng thuật toán, thực thi thử nghiệm và đối chiếu kết quả trong một môi trường thống nhất.
+Amazon Braket cho phép truy cập khi cần (on-demand) đến các trình mô phỏng lượng tử (simulators) và bộ xử lý lượng tử (QPUs). Trong cùng một môi trường, lập trình viên, sinh viên và nhà nghiên cứu có thể viết thuật toán, chạy thử và so sánh kết quả.
 
 ## 2. Kiến trúc tổng thể
 
-Luồng vận hành cơ bản:
+Quy trình cơ bản có thể biểu diễn như sau:
 
 **Notebook hoặc Braket SDK → Amazon Braket → Simulator hoặc QPU → Kết quả lưu trữ tại Amazon S3**
 
 Các thành phần chính bao gồm:
 
-- **Notebook / Braket SDK:** Nơi người dùng viết mã và khởi tạo yêu cầu tính toán.
-- **Amazon Braket:** Tiếp nhận tác vụ (quantum task) và điều phối đến thiết bị đích được lựa chọn.
-- **Simulator:** Mô phỏng mạch lượng tử trên hạ tầng tính toán cổ điển, phù hợp cho giai đoạn phát triển ban đầu.
-- **QPU:** Phần cứng lượng tử vật lý do các nhà cung cấp bên thứ ba vận hành.
-- **Amazon S3:** Lưu trữ đầu ra của tác vụ để phục vụ quá trình phân tích và hậu kiểm.
+- **Notebook / Braket SDK:** Môi trường để viết chương trình và gửi yêu cầu tính toán.
+- **Amazon Braket:** Nhận quantum task rồi chuyển tác vụ đến thiết bị đã chọn.
+- **Simulator:** Chạy mô phỏng mạch lượng tử bằng máy tính cổ điển, thích hợp ở giai đoạn phát triển và thử nghiệm ban đầu.
+- **QPU:** Thiết bị lượng tử vật lý được cung cấp và vận hành bởi bên thứ ba.
+- **Amazon S3:** Lưu kết quả đầu ra để phân tích và kiểm tra lại.
 
-Kiến trúc này cung cấp một quy trình thống nhất để phát triển mạch lượng tử, thực thi tác vụ và thu thập kết quả.
+Kiến trúc trên kết nối các bước xây dựng mạch lượng tử, gửi tác vụ chạy và lưu kết quả trong cùng một luồng làm việc.
 
 ## 3. Quy trình hoạt động
 
-Quy trình sử dụng Amazon Braket thường bao gồm các bước sau:
+Một quy trình làm việc phổ biến với Amazon Braket gồm:
 
-1. **Xây dựng mạch lượng tử:** Triển khai thuật toán bằng Python thông qua Braket SDK.
-2. **Kiểm thử cục bộ:** Chạy thử trên local simulator để xác minh logic.
-3. **Gửi tác vụ:** Chọn thiết bị mục tiêu và nộp quantum task lên Amazon Braket.
-4. **Xếp hàng và thực thi:** Chờ tài nguyên sẵn sàng, đặc biệt khi sử dụng QPU.
-5. **Thu nhận kết quả:** Đọc dữ liệu đầu ra được lưu trữ tại Amazon S3 để đánh giá và phân tích.
+1. **Tạo mạch lượng tử:** Viết thuật toán bằng Python với Braket SDK.
+2. **Thử nghiệm cục bộ:** Dùng local simulator để kiểm tra logic mạch.
+3. **Gửi quantum task:** Chọn thiết bị cần chạy và gửi tác vụ qua Amazon Braket.
+4. **Chờ và chạy:** Đợi tài nguyên được cấp, điều này thường đáng lưu ý hơn khi chọn QPU.
+5. **Lấy dữ liệu kết quả:** Đọc đầu ra trên Amazon S3 để phân tích và đánh giá.
 
-Quy trình này giúp người dùng kiểm chứng thuật toán trước khi chuyển sang sử dụng phần cứng lượng tử có yêu cầu tài nguyên cao hơn.
+Nhờ vậy, người dùng có thể xác nhận thuật toán trước khi thử trên phần cứng lượng tử đòi hỏi nhiều tài nguyên hơn.
 
 ## 4. Lựa chọn thiết bị: Simulator hay QPU?
 
 **Simulator:**
 
-Simulator phù hợp cho việc học tập, gỡ lỗi (debugging) và kiểm chứng thuật toán nhờ khả năng phản hồi tương đối nhanh. Tuy nhiên, khi số lượng qubit tăng lên, chi phí tính toán và bộ nhớ cần thiết cho quá trình mô phỏng có thể tăng rất nhanh.
+Simulator thường hữu ích cho học tập, debugging và kiểm tra thuật toán vì có thể trả kết quả khá nhanh. Dù vậy, yêu cầu về bộ nhớ và năng lực xử lý tăng mạnh khi số qubit lớn hơn.
 
 **QPU:**
 
-QPU thực thi mạch lượng tử trên phần cứng lượng tử vật lý. Điều này cho phép quan sát tác động của nhiễu lượng tử (noise) và các giới hạn của phần cứng. Kết quả có thể khác biệt so với mô phỏng, trong khi thời gian chờ hàng đợi thường dài hơn. Vì vậy, cần kiểm thử kỹ trên simulator trước khi gửi tác vụ đến QPU.
+QPU chạy mạch trên thiết bị lượng tử thật, giúp người dùng quan sát ảnh hưởng của noise và giới hạn thiết bị. Kết quả có thể không giống simulator và thời gian chờ thường lâu hơn; vì vậy nên kiểm tra mạch kỹ trước khi gửi tác vụ đến QPU.
 
 ## 5. Ứng dụng thực tế và lưu ý triển khai
 
-Amazon Braket hữu ích cho các hoạt động giáo dục, nghiên cứu tối ưu hóa, hóa học tính toán và mô phỏng vật liệu. Dù vậy, phần lớn ứng dụng hiện vẫn ở mức thử nghiệm và chưa thể thay thế máy tính cổ điển trong các tác vụ phổ thông.
+Amazon Braket có thể được dùng trong giảng dạy, nghiên cứu tối ưu hóa, hóa học tính toán và mô hình hóa vật liệu. Phần lớn ứng dụng vẫn mang tính thử nghiệm, chưa thay thế máy tính cổ điển cho các công việc thông dụng.
 
-Khi triển khai thử nghiệm, cần lưu ý các điểm sau:
+Trước và trong khi chạy thử, cần xem xét:
 
-- Ước tính chi phí trước khi chạy tác vụ trên QPU và thiết lập cảnh báo ngân sách.
-- Cân nhắc yếu tố tuân thủ và bảo mật dữ liệu vì tác vụ QPU được xử lý tại hạ tầng do các nhà cung cấp bên thứ ba vận hành.
-- Kiểm tra danh mục thiết bị khả dụng và tài liệu hướng dẫn trước mỗi đợt thử nghiệm do khả năng hỗ trợ có thể thay đổi theo thời gian.
+- Dự toán chi phí cho các tác vụ QPU và đặt cảnh báo ngân sách.
+- Đánh giá yêu cầu tuân thủ và bảo mật, vì tác vụ QPU chạy trên hạ tầng của nhà cung cấp bên ngoài.
+- Xem lại danh sách thiết bị và tài liệu hiện hành trước mỗi lần thử, do mức hỗ trợ có thể thay đổi.
 
 ## 6. Kết luận
 
-Amazon Braket mang lại lộ trình thực tế để tiếp cận điện toán lượng tử mà không phải gánh chi phí hạ tầng ban đầu. Bắt đầu với các mạch nhỏ trên simulator, tìm hiểu phân bố kết quả rồi mới thử nghiệm trên phần cứng thật sẽ giúp đội ngũ tích lũy nền tảng vững chắc trong khi công nghệ tiếp tục phát triển.
+Amazon Braket tạo điều kiện để tìm hiểu điện toán lượng tử mà không cần đầu tư ngay vào hạ tầng riêng. Đội ngũ có thể bắt đầu bằng mạch nhỏ trên simulator, quan sát phân bố kết quả rồi mới chuyển sang thiết bị thật, từng bước xây dựng kiến thức khi công nghệ vẫn đang phát triển.
 
 ## Bài viết đã đăng
 
