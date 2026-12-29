@@ -6,67 +6,35 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-Khi kỳ thực tập thuộc chương trình First Cloud AI Journey đang dần khép lại, em muốn dành thời gian nhìn lại những trải nghiệm, khó khăn và bài học đã góp phần vào sự trưởng thành của bản thân trong suốt ba tháng vừa qua. Những chia sẻ dưới đây là góc nhìn cá nhân cũng như lời cảm ơn chân thành của em đối với những cơ hội mà chương trình đã mang lại.
+Thời gian thực tập giúp em có cơ hội tham gia đầy đủ các giai đoạn của dự án, từ tìm hiểu kiến trúc đến triển khai và tài liệu hóa hệ thống. Với vai trò Backend và AI controller, em đã học cách chuyển yêu cầu dự án thành API, database, luồng điều phối AI và các bước kiểm thử cần thiết.
 
 ### Đánh giá chung
 
 **1. Môi trường làm việc**
 
-Được có cơ hội làm việc trực tiếp tại văn phòng AWS là một trong những trải nghiệm đáng nhớ nhất đối với em trong kỳ thực tập. Là một sinh viên đại học, việc được tiếp xúc với môi trường công nghệ chuyên nghiệp giúp em hiểu rõ hơn sự khác biệt giữa những kiến thức được học trên giảng đường và cách tiếp cận chúng trong môi trường làm việc thực tế.
+Môi trường nhóm yêu cầu em chủ động trao đổi, thống nhất công nghệ và cập nhật tiến độ. Việc phân công rõ vai trò Backend và AI controller giúp em tập trung phát triển các phần kỹ thuật được giao, đồng thời hiểu rằng backend cần phối hợp chặt chẽ với frontend, database và mô hình AI.
 
-Trải nghiệm này khuyến khích em trở nên chủ động, kỷ luật và có trách nhiệm hơn với công việc của em. Điều em trân trọng nhất là cơ hội được tìm hiểu những công nghệ chưa quen thuộc và từng bước xây dựng sự tự tin để vượt qua những khó khăn.
+**2. Sự hỗ trợ trong nhóm**
 
-Nhìn lại, em nhận thấy môi trường thực tập không chỉ giúp em phát triển về chuyên môn mà còn góp phần thay đổi tích cực thái độ của em đối với việc học tập và phát triển nghề nghiệp.
+Trong quá trình thực hiện, em có thể trao đổi để chốt đề tài, thiết kế công nghệ và kiểm tra phần tích hợp. Việc nhận phản hồi khi kiểm thử và triển khai giúp em sửa lỗi, bổ sung xử lý ngoại lệ và hoàn thiện tài liệu. Những buổi thống nhất tại các mốc quan trọng giúp nhóm duy trì cùng một hướng và hạn chế sai lệch kỹ thuật.
 
-**2. Sự hỗ trợ từ Mentor / Ban quản lý chương trình**
+**3. Sự phù hợp với chuyên ngành**
 
-Em chân thành cảm ơn sự hướng dẫn và hỗ trợ mà em nhận được trong suốt kỳ thực tập, đặc biệt là giai đoạn đầu khi nhiều kiến thức về Cloud và AI vẫn còn khá mới mẻ đối với em.
-
-Mặc dù không thường xuyên làm việc trực tiếp cùng các anh chị mentor mỗi ngày, những hướng dẫn ban đầu và sự phản hồi kịp thời khi em gặp khó khăn đã giúp em có định hướng rõ ràng hơn trong công việc.
-
-Trải nghiệm này cũng giúp em hiểu được tầm quan trọng của khả năng tự học. Thay vì mong đợi có ngay câu trả lời cho mọi vấn đề, em dần học được cách chủ động nghiên cứu, phân tích khó khăn và đặt những câu hỏi có trọng tâm hơn.
-
-Em tin rằng nếu có thêm những buổi trao đổi với các anh chị mentor tại các cột mốc quan trọng của dự án, trải nghiệm thực tập của các bạn sinh viên sau này sẽ càng có giá trị hơn.
-
-**3. Sự phù hợp giữa công việc và chuyên ngành học**
-
-Kỳ thực tập có sự liên hệ chặt chẽ với ngành Công nghệ thông tin và chương trình Computing mà em đang theo học tại FPT Greenwich.
-
-Thông qua dự án FabricAdvisor AI, em có cơ hội kết nối những kiến thức về lập trình, cơ sở dữ liệu, phát triển phần mềm và giải quyết vấn đề với việc ứng dụng các công nghệ Cloud và trí tuệ nhân tạo vào thực tế.
-
-Việc tìm hiểu Java Backend, tích hợp dữ liệu SQLite, xử lý ý định người dùng bằng tiếng Việt và cơ chế đề xuất vải giúp em hiểu rõ hơn cách các thành phần kỹ thuật phối hợp với nhau để giải quyết một vấn đề thực tế.
-
-Kỳ thực tập cũng giúp em xác định rõ hơn những lĩnh vực mà em muốn tiếp tục phát triển trong tương lai, đặc biệt là Backend, điện toán đám mây và các ứng dụng trí tuệ nhân tạo.
+Công việc có sự liên kết trực tiếp với chuyên ngành Backend và phát triển phần mềm. Em được thực hành kiến trúc backend, thiết kế API, database, kết nối mô hình AI, kiểm thử và triển khai. Trước khi triển khai, em cũng nghiên cứu các chủ đề hỗ trợ như quy trình phát triển game, chiến đấu, asset và play test để hiểu bối cảnh sản phẩm rộng hơn.
 
 **4. Cơ hội học hỏi và phát triển kỹ năng**
 
-Trong suốt ba tháng thực tập, em có nhiều cơ hội để phát triển cả kiến thức chuyên môn lẫn kỹ năng làm việc.
+Từ việc tìm hiểu kiến trúc và vai trò của AI controller, em đã tiếp cận quy trình hoàn chỉnh: dựng backend thử nghiệm, thiết kế database, xây API, viết AI controller, bổ sung xử lý lỗi và ghi log, kết nối frontend, triển khai và kiểm thử sau triển khai.
 
-Bên cạnh việc tìm hiểu các công nghệ AWS và AI, em hiểu rõ hơn về tích hợp backend, xử lý dữ liệu có cấu trúc, quy trình đề xuất và tầm quan trọng của việc đảm bảo các đề xuất từ AI dựa trên dữ liệu hiện có cũng như yêu cầu thực tế của người dùng.
-
-Quá trình xây dựng tài liệu kỹ thuật, hoàn thiện báo cáo thực tập song ngữ bằng Hugo và GitHub Codespaces, cũng như chia sẻ kiến thức thông qua các bài blog đã giúp em cải thiện khả năng tổ chức và trình bày thông tin kỹ thuật.
-
-Tuy nhiên, sự thay đổi có ý nghĩa nhất đối với em nằm ở cách tiếp cận công việc. Em học được cách kiên nhẫn hơn khi gặp khó khăn, chủ động hơn trong việc tìm hiểu kiến thức mới và có trách nhiệm hơn đối với chất lượng những phần việc mà em đóng góp.
+Các công việc này giúp em cải thiện khả năng đọc tài liệu kỹ thuật, nghiên cứu công nghệ, phân tích lỗi và tổ chức tài liệu. Việc viết tài liệu backend, API, database cùng hướng dẫn cài đặt cũng giúp em rèn cách truyền đạt các quyết định kỹ thuật.
 
 **5. Văn hóa và tinh thần đồng đội**
 
-Được làm việc cùng các thành viên trong nhóm là một phần quan trọng và ý nghĩa trong trải nghiệm thực tập của em.
+Việc cùng nhau chốt đề tài, proposal, công nghệ và lịch họp tạo nền tảng cho quá trình làm việc. Em nhận thấy một backend ổn định phụ thuộc vào database, API, AI controller, frontend và quy trình triển khai, nên sự thống nhất giữa các thành viên rất quan trọng.
 
-FabricAdvisor AI là dự án được phát triển bởi một nhóm gồm năm thành viên. Trong suốt quá trình thực hiện, em nhận ra rằng sự thành công của một dự án không chỉ phụ thuộc vào năng lực kỹ thuật của từng cá nhân mà còn cần khả năng giao tiếp, phối hợp và tôn trọng những đóng góp của nhau.
+**6. Chính sách và điều kiện thực tập**
 
-Việc nhìn thấy những nỗ lực của cả nhóm cùng tạo nên một hệ thống hoàn chỉnh mang lại cho em cảm giác tự hào và thành tựu thực sự. Điều đó cũng giúp em hiểu rằng công việc của mỗi thành viên, dù đảm nhận những trách nhiệm khác nhau, đều có ý nghĩa đối với thành công chung.
-
-Em trân trọng cơ hội được học hỏi và đồng hành cùng các thành viên trong nhóm cũng như các anh chị mentor. Những bài học từ trải nghiệm này sẽ tiếp tục đồng hành cùng em trong các dự án sau này.
-
-**6. Chính sách và quyền lợi thực tập**
-
-Mặc dù kỳ thực tập không có trợ cấp tài chính, em vẫn đánh giá đây là một trải nghiệm có giá trị nhờ những cơ hội phát triển chuyên môn và bản thân mà chương trình mang lại.
-
-Việc được tiếp xúc với môi trường làm việc tại AWS, tìm hiểu các công nghệ Cloud và AI, tham gia những sự kiện kỹ thuật và đóng góp vào một dự án thực tế cùng đội nhóm đã mang đến cho em những góc nhìn vượt ra ngoài phạm vi kiến thức trên giảng đường.
-
-Em tin rằng một lộ trình học tập rõ ràng hơn, những phản hồi định kỳ về tiến độ và các hoạt động thực hành kỹ thuật bổ sung sẽ giúp nâng cao giá trị mà chương trình mang lại cho các thực tập sinh trong tương lai.
-
-Đối với em, những kiến thức, kinh nghiệm và động lực học tập có được là những giá trị ý nghĩa sẽ tiếp tục phát huy tác dụng ngay cả khi kỳ thực tập đã kết thúc.
+Trong phạm vi công việc ghi nhận, em đánh giá có nhiều cơ hội thực hành và hoàn thiện sản phẩm. Một lộ trình rõ hơn theo từng tuần, phản hồi ở các mốc triển khai và tiêu chí kiểm thử thống nhất sẽ giúp em đánh giá chất lượng công việc chính xác hơn.
 
 ---
 
@@ -74,33 +42,15 @@ Em tin rằng một lộ trình học tập rõ ràng hơn, những phản hồi
 
 **Điều bạn hài lòng nhất trong thời gian thực tập là gì?**
 
-Điều khiến em hài lòng nhất là được chứng kiến dự án FabricAdvisor AI của nhóm hoàn thành thành công.
-
-Khi mới bắt đầu kỳ thực tập, nhiều kiến thức về Cloud và AI vẫn còn khá xa lạ đối với em. Theo thời gian, thông qua quá trình nghiên cứu, học hỏi thực tế và phối hợp cùng các thành viên trong nhóm, em dần hiểu rõ hơn cách những công nghệ này có thể được ứng dụng để tạo nên một sản phẩm có ý nghĩa.
-
-Khoảnh khắc nhìn thấy hệ thống hoàn chỉnh có thể tiếp nhận yêu cầu bằng tiếng Việt và đưa ra những đề xuất vải phù hợp khiến em cảm thấy những nỗ lực của cả nhóm thực sự xứng đáng.
-
-Quan trọng hơn, trải nghiệm này giúp em nhìn nhận được sự tiến bộ của chính em. Em tự hào không chỉ vì những gì cả nhóm đã đạt được mà còn vì bản thân đã trưởng thành hơn trong cách học tập, làm việc và đối diện với những thử thách.
+Điều em hài lòng nhất là đã tham gia một tiến trình kỹ thuật trọn vẹn, từ phân tích kiến trúc đến backend thử nghiệm, database, API, AI controller, tích hợp frontend và triển khai. Việc sửa lỗi, bổ sung xử lý ngoại lệ, ghi log và hoàn thiện tài liệu cho thấy công việc không dừng lại ở việc viết code.
 
 **Bạn nghĩ công ty cần cải thiện điều gì cho các thực tập sinh sau?**
 
-Em nghĩ các thực tập sinh trong tương lai sẽ được hưởng lợi từ một lộ trình học tập có những cột mốc rõ ràng hơn và có thêm cơ hội trao đổi tiến độ cùng các anh chị mentor.
-
-Những buổi thảo luận ngắn tại các giai đoạn quan trọng của dự án sẽ giúp thực tập sinh nhận diện khó khăn sớm hơn, hiểu rõ trách nhiệm của mình và nhận được phản hồi trước khi các vấn đề trở nên phức tạp.
-
-Bên cạnh đó, em cũng mong chương trình khuyến khích các nhóm duy trì tài liệu kỹ thuật trong suốt quá trình phát triển dự án, bao gồm trách nhiệm của từng thành phần, những quyết định tích hợp và các bài học kinh nghiệm.
-
-Những cải thiện này có thể giúp thực tập sinh hiểu sâu hơn về công việc của mình, đồng thời vẫn duy trì được tính chủ động và khả năng tự học vốn rất quan trọng trong quá trình học tập thực tế.
+Cần có tiêu chí kiểm thử rõ ràng cho từng mốc, một quy trình phản hồi ngắn sau prototype và hướng dẫn về cách ghi log, xử lý lỗi, hiệu năng và triển khai. Các nhóm cũng nên duy trì một tài liệu chung về kiến trúc, database, API và quyết định công nghệ.
 
 **Nếu giới thiệu cho bạn bè, bạn có khuyên họ thực tập ở đây không? Vì sao?**
 
-Có. Em sẽ giới thiệu chương trình First Cloud AI Journey cho những người bạn quan tâm đến điện toán đám mây, trí tuệ nhân tạo và phát triển phần mềm.
-
-Em tin rằng chương trình mang đến cho sinh viên một cơ hội có giá trị để bước ra khỏi phạm vi học tập trên giảng đường, tiếp cận những công nghệ thực tế, trải nghiệm môi trường làm việc chuyên nghiệp và khám phá những điểm mạnh cũng như những hạn chế của bản thân.
-
-Tuy nhiên, em cũng sẽ chia sẻ rằng giá trị của kỳ thực tập phụ thuộc rất nhiều vào sự chủ động của mỗi người. Các bạn cần chuẩn bị tinh thần tự học, kiên nhẫn trước những khó khăn mới và có trách nhiệm với sự phát triển của chính mình.
-
-Đối với những người tham gia với sự tò mò và tinh thần thực sự muốn học hỏi, em tin đây có thể trở thành một nền tảng ý nghĩa cho sự nghiệp trong tương lai.
+Có, đặc biệt đối với những người muốn thực hành backend, AI controller, database và triển khai. Chương trình có khả năng giúp sinh viên tiếp cận quy trình xây dựng sản phẩm qua nhiều giai đoạn. Em cũng khuyến nghị người tham gia chủ động nghiên cứu, ghi nhận tiến độ và xác nhận yêu cầu kỹ thuật sớm.
 
 ---
 
@@ -108,35 +58,18 @@ Tuy nhiên, em cũng sẽ chia sẻ rằng giá trị của kỳ thực tập ph
 
 **Bạn có đề xuất gì để cải thiện trải nghiệm thực tập không?**
 
-Dựa trên những trải nghiệm của bản thân, em xin đóng góp một số đề xuất mang tính xây dựng như sau:
-
-- Tiếp tục duy trì các cơ hội thực hành Cloud và những dự án thực tế giúp sinh viên kết nối kiến thức kỹ thuật với các vấn đề thực tiễn.
-- Tăng cường những buổi phản hồi từ các anh chị mentor tại các cột mốc quan trọng của dự án.
-- Khuyến khích các nhóm ghi lại những quyết định kỹ thuật, trách nhiệm, khó khăn trong quá trình tích hợp và bài học kinh nghiệm xuyên suốt quá trình phát triển.
-- Tiếp tục tổ chức các sự kiện cộng đồng, workshop và những buổi chia sẻ kiến thức chuyên môn.
-- Tạo thêm cơ hội để thực tập sinh trình bày tiến độ dự án và trao đổi kinh nghiệm với các nhóm khác.
-- Tổ chức một buổi tổng kết dự án và chia sẻ kiến thức cuối kỳ để thực tập sinh nhìn nhận lại sự tiến bộ của bản thân và xác định những lĩnh vực cần tiếp tục phát triển.
-
-Em tin rằng những cải thiện này sẽ giúp các thực tập sinh trong tương lai tận dụng tốt hơn khoảng thời gian tham gia chương trình, đồng thời vẫn phát huy được tinh thần chủ động và học tập thông qua thực hành.
+- Tạo các mốc kiểm tra rõ ràng cho prototype, API, database, AI controller và triển khai.
+- Thiết lập quy trình đánh giá code và phản hồi về xử lý lỗi, bảo mật và hiệu năng.
+- Khuyến khích mỗi thành viên duy trì nhật ký kỹ thuật, tài liệu quyết định và hướng dẫn vận hành.
+- Tổ chức buổi tổng kết công nghệ tại các giai đoạn: backend, tích hợp, triển khai và tài liệu.
+- Chuẩn hóa tiêu chí kiểm thử trước khi frontend và backend được ghép nối.
 
 **Bạn có muốn tiếp tục tham gia chương trình trong tương lai không?**
 
-Có. Nếu có những cơ hội phù hợp, em rất mong được tiếp tục tham gia các hoạt động cộng đồng FCAJ, những workshop kỹ thuật và các buổi chia sẻ kiến thức.
-
-Mặc dù kỳ thực tập đang dần khép lại, em không xem đây là điểm kết thúc của hành trình học tập.
-
-Những trải nghiệm đã có mang đến cho em động lực mạnh mẽ hơn để tiếp tục phát triển kiến thức về Backend, Cloud và các ứng dụng AI. Em hy vọng có thể vận dụng những bài học này vào các dự án trong tương lai và, khi có cơ hội, chia sẻ những kinh nghiệm của em với các bạn sinh viên đang bắt đầu hành trình tìm hiểu công nghệ.
+Có. Em mong có cơ hội tiếp tục phát triển backend, tích hợp AI và vận hành hệ thống. Kiến thức đã có giúp em định hướng rõ hơn về các kỹ năng cần nâng cao, gồm kiểm thử tự động, giám sát, bảo mật, hiệu năng và tài liệu vận hành.
 
 **Những chia sẻ hoặc nhận xét khác:**
 
-Nhìn lại ba tháng vừa qua, điều em trân trọng nhất không chỉ là những kiến thức kỹ thuật đã học được hay việc dự án FabricAdvisor AI hoàn thành thành công, mà còn là sự thay đổi trong cách em tiếp cận công việc và phát triển bản thân.
+Kỳ thực tập giúp em nhận ra backend không chỉ là xây API; công việc còn bao gồm database, quan hệ dữ liệu, xử lý lỗi, ghi log, kiểm thử, tích hợp, triển khai và tài liệu vận hành. Việc hoàn thành từng phần theo đúng mốc cùng việc rà soát lại sau tích hợp đã giúp em hình thành cách làm việc có trách nhiệm và có hệ thống hơn.
 
-Khi mới bắt đầu kỳ thực tập, có nhiều kiến thức mà em chưa thực sự hiểu rõ và những khó khăn mà em chưa biết cách giải quyết ngay lập tức. Từng bước một, em học được cách tiếp cận vấn đề, đặt câu hỏi tốt hơn, tiếp nhận những phản hồi và có trách nhiệm hơn với những đóng góp của em.
-
-Kỳ thực tập vẫn có những hạn chế và những điều có thể cải thiện, nhưng điều đó không làm giảm đi giá trị của những trải nghiệm mà em đã nhận được. Ngược lại, chúng giúp em có một góc nhìn thực tế hơn về môi trường làm việc chuyên nghiệp và hiểu được tầm quan trọng của việc không ngừng học hỏi.
-
-Em sẽ nhớ những cơ hội được học tập và đồng hành cùng các thành viên trong nhóm cũng như các anh chị mentor. Em xin gửi lời cảm ơn chân thành đến FCAJ Vietnam, tất cả các anh chị đã hỗ trợ em trong suốt chương trình và bộ phận Quan hệ doanh nghiệp của FPT Greenwich đã tạo điều kiện để em có được trải nghiệm này.
-
-Em biết ơn vì đã có cơ hội trở thành một phần của kỳ thực tập. Em khép lại chương trình với niềm tự hào về những gì đã đạt được, những bài học có ý nghĩa và động lực rõ ràng để tiếp tục hoàn thiện bản thân.
-
-Đối với em, kỳ thực tập này không chỉ là một cột mốc trong hành trình đại học, mà còn là một sự khởi đầu quan trọng cho hình ảnh của người làm công nghệ mà em mong muốn trở thành trong tương lai.
+Trong tương lai, em muốn tiếp tục củng cố khả năng thiết kế API, kiểm thử tự động, xử lý hiệu năng và giám sát hệ thống, đồng thời hoàn thiện kỹ năng trình bày kỹ thuật để làm rõ ý tưởng cho nhóm.
